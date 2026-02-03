@@ -1,0 +1,45 @@
+{
+  "input_path": "outputs/raw/google_trends_weekly.csv",
+  "output_path": "outputs/raw/google_trends.csv",
+  "drop_partial_weeks": true,
+  "n_rows_input_after_filtering": 1305,
+  "months_in_output": 61,
+  "brands_in_output": [
+    "vans",
+    "the_north_face",
+    "dickies",
+    "supreme",
+    "timberland"
+  ],
+  "missing_brands_in_output": [],
+  "coverage_by_brand": [
+    {
+      "brand": "dickies",
+      "total_months": 61,
+      "months_with_data": 61
+    },
+    {
+      "brand": "supreme",
+      "total_months": 61,
+      "months_with_data": 61
+    },
+    {
+      "brand": "the_north_face",
+      "total_months": 61,
+      "months_with_data": 61
+    },
+    {
+      "brand": "timberland",
+      "total_months": 61,
+      "months_with_data": 61
+    },
+    {
+      "brand": "vans",
+      "total_months": 61,
+      "months_with_data": 61
+    }
+  ],
+  "date_month_min": "2021-01",
+  "date_month_max": "2026-01",
+  "note": "Google Trends index is normalized within the query panel. Ensure the weekly pull used all 5 brands together in the same request."
+}

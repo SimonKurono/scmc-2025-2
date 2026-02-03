@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-01-29T17:24:42Z",
+  "params": {
+    "geo": "US",
+    "date": "today 5-y",
+    "tz": -480,
+    "hl": "en",
+    "data_type": "TIMESERIES",
+    "engine": "google_trends"
+  },
+  "queries": {
+    "dickies": "Dickies",
+    "vans": "Vans",
+    "the_north_face": "The North Face",
+    "supreme": "Supreme",
+    "timberland": "Timberland"
+  }
+}

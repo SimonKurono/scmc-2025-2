@@ -1,0 +1,1311 @@
+date_range_str,timestamp,date_week_start,brand,query_raw,search_index,is_partial
+"Jan 24 – 30, 2021",1611446400,2021-01-24,dickies,Dickies,3,False
+"Jan 24 – 30, 2021",1611446400,2021-01-24,vans,Vans,18,False
+"Jan 24 – 30, 2021",1611446400,2021-01-24,the_north_face,The North Face,3,False
+"Jan 24 – 30, 2021",1611446400,2021-01-24,supreme,Supreme,18,False
+"Jan 24 – 30, 2021",1611446400,2021-01-24,timberland,Timberland,5,False
+"Jan 31 – Feb 6, 2021",1612051200,2021-01-31,dickies,Dickies,3,False
+"Jan 31 – Feb 6, 2021",1612051200,2021-01-31,vans,Vans,18,False
+"Jan 31 – Feb 6, 2021",1612051200,2021-01-31,the_north_face,The North Face,2,False
+"Jan 31 – Feb 6, 2021",1612051200,2021-01-31,supreme,Supreme,18,False
+"Jan 31 – Feb 6, 2021",1612051200,2021-01-31,timberland,Timberland,5,False
+"Feb 7 – 13, 2021",1612656000,2021-02-07,dickies,Dickies,3,False
+"Feb 7 – 13, 2021",1612656000,2021-02-07,vans,Vans,18,False
+"Feb 7 – 13, 2021",1612656000,2021-02-07,the_north_face,The North Face,2,False
+"Feb 7 – 13, 2021",1612656000,2021-02-07,supreme,Supreme,19,False
+"Feb 7 – 13, 2021",1612656000,2021-02-07,timberland,Timberland,5,False
+"Feb 14 – 20, 2021",1613260800,2021-02-14,dickies,Dickies,3,False
+"Feb 14 – 20, 2021",1613260800,2021-02-14,vans,Vans,17,False
+"Feb 14 – 20, 2021",1613260800,2021-02-14,the_north_face,The North Face,2,False
+"Feb 14 – 20, 2021",1613260800,2021-02-14,supreme,Supreme,20,False
+"Feb 14 – 20, 2021",1613260800,2021-02-14,timberland,Timberland,5,False
+"Feb 21 – 27, 2021",1613865600,2021-02-21,dickies,Dickies,3,False
+"Feb 21 – 27, 2021",1613865600,2021-02-21,vans,Vans,18,False
+"Feb 21 – 27, 2021",1613865600,2021-02-21,the_north_face,The North Face,2,False
+"Feb 21 – 27, 2021",1613865600,2021-02-21,supreme,Supreme,23,False
+"Feb 21 – 27, 2021",1613865600,2021-02-21,timberland,Timberland,4,False
+"Feb 28 – Mar 6, 2021",1614470400,2021-02-28,dickies,Dickies,3,False
+"Feb 28 – Mar 6, 2021",1614470400,2021-02-28,vans,Vans,20,False
+"Feb 28 – Mar 6, 2021",1614470400,2021-02-28,the_north_face,The North Face,2,False
+"Feb 28 – Mar 6, 2021",1614470400,2021-02-28,supreme,Supreme,24,False
+"Feb 28 – Mar 6, 2021",1614470400,2021-02-28,timberland,Timberland,3,False
+"Mar 7 – 13, 2021",1615075200,2021-03-07,dickies,Dickies,3,False
+"Mar 7 – 13, 2021",1615075200,2021-03-07,vans,Vans,20,False
+"Mar 7 – 13, 2021",1615075200,2021-03-07,the_north_face,The North Face,1,False
+"Mar 7 – 13, 2021",1615075200,2021-03-07,supreme,Supreme,18,False
+"Mar 7 – 13, 2021",1615075200,2021-03-07,timberland,Timberland,3,False
+"Mar 14 – 20, 2021",1615680000,2021-03-14,dickies,Dickies,4,False
+"Mar 14 – 20, 2021",1615680000,2021-03-14,vans,Vans,21,False
+"Mar 14 – 20, 2021",1615680000,2021-03-14,the_north_face,The North Face,1,False
+"Mar 14 – 20, 2021",1615680000,2021-03-14,supreme,Supreme,18,False
+"Mar 14 – 20, 2021",1615680000,2021-03-14,timberland,Timberland,3,False
+"Mar 21 – 27, 2021",1616284800,2021-03-21,dickies,Dickies,4,False
+"Mar 21 – 27, 2021",1616284800,2021-03-21,vans,Vans,22,False
+"Mar 21 – 27, 2021",1616284800,2021-03-21,the_north_face,The North Face,1,False
+"Mar 21 – 27, 2021",1616284800,2021-03-21,supreme,Supreme,20,False
+"Mar 21 – 27, 2021",1616284800,2021-03-21,timberland,Timberland,3,False
+"Mar 28 – Apr 3, 2021",1616889600,2021-03-28,dickies,Dickies,4,False
+"Mar 28 – Apr 3, 2021",1616889600,2021-03-28,vans,Vans,23,False
+"Mar 28 – Apr 3, 2021",1616889600,2021-03-28,the_north_face,The North Face,1,False
+"Mar 28 – Apr 3, 2021",1616889600,2021-03-28,supreme,Supreme,19,False
+"Mar 28 – Apr 3, 2021",1616889600,2021-03-28,timberland,Timberland,3,False
+"Apr 4 – 10, 2021",1617494400,2021-04-04,dickies,Dickies,4,False
+"Apr 4 – 10, 2021",1617494400,2021-04-04,vans,Vans,21,False
+"Apr 4 – 10, 2021",1617494400,2021-04-04,the_north_face,The North Face,1,False
+"Apr 4 – 10, 2021",1617494400,2021-04-04,supreme,Supreme,19,False
+"Apr 4 – 10, 2021",1617494400,2021-04-04,timberland,Timberland,3,False
+"Apr 11 – 17, 2021",1618099200,2021-04-11,dickies,Dickies,3,False
+"Apr 11 – 17, 2021",1618099200,2021-04-11,vans,Vans,22,False
+"Apr 11 – 17, 2021",1618099200,2021-04-11,the_north_face,The North Face,1,False
+"Apr 11 – 17, 2021",1618099200,2021-04-11,supreme,Supreme,23,False
+"Apr 11 – 17, 2021",1618099200,2021-04-11,timberland,Timberland,3,False
+"Apr 18 – 24, 2021",1618704000,2021-04-18,dickies,Dickies,3,False
+"Apr 18 – 24, 2021",1618704000,2021-04-18,vans,Vans,21,False
+"Apr 18 – 24, 2021",1618704000,2021-04-18,the_north_face,The North Face,1,False
+"Apr 18 – 24, 2021",1618704000,2021-04-18,supreme,Supreme,19,False
+"Apr 18 – 24, 2021",1618704000,2021-04-18,timberland,Timberland,2,False
+"Apr 25 – May 1, 2021",1619308800,2021-04-25,dickies,Dickies,3,False
+"Apr 25 – May 1, 2021",1619308800,2021-04-25,vans,Vans,20,False
+"Apr 25 – May 1, 2021",1619308800,2021-04-25,the_north_face,The North Face,1,False
+"Apr 25 – May 1, 2021",1619308800,2021-04-25,supreme,Supreme,20,False
+"Apr 25 – May 1, 2021",1619308800,2021-04-25,timberland,Timberland,3,False
+"May 2 – 8, 2021",1619913600,2021-05-02,dickies,Dickies,3,False
+"May 2 – 8, 2021",1619913600,2021-05-02,vans,Vans,21,False
+"May 2 – 8, 2021",1619913600,2021-05-02,the_north_face,The North Face,1,False
+"May 2 – 8, 2021",1619913600,2021-05-02,supreme,Supreme,19,False
+"May 2 – 8, 2021",1619913600,2021-05-02,timberland,Timberland,2,False
+"May 9 – 15, 2021",1620518400,2021-05-09,dickies,Dickies,3,False
+"May 9 – 15, 2021",1620518400,2021-05-09,vans,Vans,19,False
+"May 9 – 15, 2021",1620518400,2021-05-09,the_north_face,The North Face,1,False
+"May 9 – 15, 2021",1620518400,2021-05-09,supreme,Supreme,17,False
+"May 9 – 15, 2021",1620518400,2021-05-09,timberland,Timberland,3,False
+"May 16 – 22, 2021",1621123200,2021-05-16,dickies,Dickies,3,False
+"May 16 – 22, 2021",1621123200,2021-05-16,vans,Vans,19,False
+"May 16 – 22, 2021",1621123200,2021-05-16,the_north_face,The North Face,1,False
+"May 16 – 22, 2021",1621123200,2021-05-16,supreme,Supreme,19,False
+"May 16 – 22, 2021",1621123200,2021-05-16,timberland,Timberland,2,False
+"May 23 – 29, 2021",1621728000,2021-05-23,dickies,Dickies,3,False
+"May 23 – 29, 2021",1621728000,2021-05-23,vans,Vans,19,False
+"May 23 – 29, 2021",1621728000,2021-05-23,the_north_face,The North Face,1,False
+"May 23 – 29, 2021",1621728000,2021-05-23,supreme,Supreme,16,False
+"May 23 – 29, 2021",1621728000,2021-05-23,timberland,Timberland,3,False
+"May 30 – Jun 5, 2021",1622332800,2021-05-30,dickies,Dickies,3,False
+"May 30 – Jun 5, 2021",1622332800,2021-05-30,vans,Vans,21,False
+"May 30 – Jun 5, 2021",1622332800,2021-05-30,the_north_face,The North Face,1,False
+"May 30 – Jun 5, 2021",1622332800,2021-05-30,supreme,Supreme,15,False
+"May 30 – Jun 5, 2021",1622332800,2021-05-30,timberland,Timberland,2,False
+"Jun 6 – 12, 2021",1622937600,2021-06-06,dickies,Dickies,3,False
+"Jun 6 – 12, 2021",1622937600,2021-06-06,vans,Vans,20,False
+"Jun 6 – 12, 2021",1622937600,2021-06-06,the_north_face,The North Face,1,False
+"Jun 6 – 12, 2021",1622937600,2021-06-06,supreme,Supreme,16,False
+"Jun 6 – 12, 2021",1622937600,2021-06-06,timberland,Timberland,2,False
+"Jun 13 – 19, 2021",1623542400,2021-06-13,dickies,Dickies,3,False
+"Jun 13 – 19, 2021",1623542400,2021-06-13,vans,Vans,19,False
+"Jun 13 – 19, 2021",1623542400,2021-06-13,the_north_face,The North Face,1,False
+"Jun 13 – 19, 2021",1623542400,2021-06-13,supreme,Supreme,19,False
+"Jun 13 – 19, 2021",1623542400,2021-06-13,timberland,Timberland,2,False
+"Jun 20 – 26, 2021",1624147200,2021-06-20,dickies,Dickies,3,False
+"Jun 20 – 26, 2021",1624147200,2021-06-20,vans,Vans,19,False
+"Jun 20 – 26, 2021",1624147200,2021-06-20,the_north_face,The North Face,1,False
+"Jun 20 – 26, 2021",1624147200,2021-06-20,supreme,Supreme,19,False
+"Jun 20 – 26, 2021",1624147200,2021-06-20,timberland,Timberland,2,False
+"Jun 27 – Jul 3, 2021",1624752000,2021-06-27,dickies,Dickies,3,False
+"Jun 27 – Jul 3, 2021",1624752000,2021-06-27,vans,Vans,18,False
+"Jun 27 – Jul 3, 2021",1624752000,2021-06-27,the_north_face,The North Face,1,False
+"Jun 27 – Jul 3, 2021",1624752000,2021-06-27,supreme,Supreme,18,False
+"Jun 27 – Jul 3, 2021",1624752000,2021-06-27,timberland,Timberland,2,False
+"Jul 4 – 10, 2021",1625356800,2021-07-04,dickies,Dickies,3,False
+"Jul 4 – 10, 2021",1625356800,2021-07-04,vans,Vans,20,False
+"Jul 4 – 10, 2021",1625356800,2021-07-04,the_north_face,The North Face,1,False
+"Jul 4 – 10, 2021",1625356800,2021-07-04,supreme,Supreme,15,False
+"Jul 4 – 10, 2021",1625356800,2021-07-04,timberland,Timberland,2,False
+"Jul 11 – 17, 2021",1625961600,2021-07-11,dickies,Dickies,3,False
+"Jul 11 – 17, 2021",1625961600,2021-07-11,vans,Vans,21,False
+"Jul 11 – 17, 2021",1625961600,2021-07-11,the_north_face,The North Face,1,False
+"Jul 11 – 17, 2021",1625961600,2021-07-11,supreme,Supreme,14,False
+"Jul 11 – 17, 2021",1625961600,2021-07-11,timberland,Timberland,3,False
+"Jul 18 – 24, 2021",1626566400,2021-07-18,dickies,Dickies,4,False
+"Jul 18 – 24, 2021",1626566400,2021-07-18,vans,Vans,22,False
+"Jul 18 – 24, 2021",1626566400,2021-07-18,the_north_face,The North Face,1,False
+"Jul 18 – 24, 2021",1626566400,2021-07-18,supreme,Supreme,15,False
+"Jul 18 – 24, 2021",1626566400,2021-07-18,timberland,Timberland,3,False
+"Jul 25 – 31, 2021",1627171200,2021-07-25,dickies,Dickies,4,False
+"Jul 25 – 31, 2021",1627171200,2021-07-25,vans,Vans,26,False
+"Jul 25 – 31, 2021",1627171200,2021-07-25,the_north_face,The North Face,2,False
+"Jul 25 – 31, 2021",1627171200,2021-07-25,supreme,Supreme,14,False
+"Jul 25 – 31, 2021",1627171200,2021-07-25,timberland,Timberland,3,False
+"Aug 1 – 7, 2021",1627776000,2021-08-01,dickies,Dickies,4,False
+"Aug 1 – 7, 2021",1627776000,2021-08-01,vans,Vans,25,False
+"Aug 1 – 7, 2021",1627776000,2021-08-01,the_north_face,The North Face,2,False
+"Aug 1 – 7, 2021",1627776000,2021-08-01,supreme,Supreme,13,False
+"Aug 1 – 7, 2021",1627776000,2021-08-01,timberland,Timberland,3,False
+"Aug 8 – 14, 2021",1628380800,2021-08-08,dickies,Dickies,4,False
+"Aug 8 – 14, 2021",1628380800,2021-08-08,vans,Vans,26,False
+"Aug 8 – 14, 2021",1628380800,2021-08-08,the_north_face,The North Face,2,False
+"Aug 8 – 14, 2021",1628380800,2021-08-08,supreme,Supreme,14,False
+"Aug 8 – 14, 2021",1628380800,2021-08-08,timberland,Timberland,3,False
+"Aug 15 – 21, 2021",1628985600,2021-08-15,dickies,Dickies,4,False
+"Aug 15 – 21, 2021",1628985600,2021-08-15,vans,Vans,25,False
+"Aug 15 – 21, 2021",1628985600,2021-08-15,the_north_face,The North Face,2,False
+"Aug 15 – 21, 2021",1628985600,2021-08-15,supreme,Supreme,17,False
+"Aug 15 – 21, 2021",1628985600,2021-08-15,timberland,Timberland,3,False
+"Aug 22 – 28, 2021",1629590400,2021-08-22,dickies,Dickies,4,False
+"Aug 22 – 28, 2021",1629590400,2021-08-22,vans,Vans,23,False
+"Aug 22 – 28, 2021",1629590400,2021-08-22,the_north_face,The North Face,2,False
+"Aug 22 – 28, 2021",1629590400,2021-08-22,supreme,Supreme,20,False
+"Aug 22 – 28, 2021",1629590400,2021-08-22,timberland,Timberland,3,False
+"Aug 29 – Sep 4, 2021",1630195200,2021-08-29,dickies,Dickies,3,False
+"Aug 29 – Sep 4, 2021",1630195200,2021-08-29,vans,Vans,20,False
+"Aug 29 – Sep 4, 2021",1630195200,2021-08-29,the_north_face,The North Face,2,False
+"Aug 29 – Sep 4, 2021",1630195200,2021-08-29,supreme,Supreme,21,False
+"Aug 29 – Sep 4, 2021",1630195200,2021-08-29,timberland,Timberland,3,False
+"Sep 5 – 11, 2021",1630800000,2021-09-05,dickies,Dickies,4,False
+"Sep 5 – 11, 2021",1630800000,2021-09-05,vans,Vans,20,False
+"Sep 5 – 11, 2021",1630800000,2021-09-05,the_north_face,The North Face,2,False
+"Sep 5 – 11, 2021",1630800000,2021-09-05,supreme,Supreme,18,False
+"Sep 5 – 11, 2021",1630800000,2021-09-05,timberland,Timberland,4,False
+"Sep 12 – 18, 2021",1631404800,2021-09-12,dickies,Dickies,4,False
+"Sep 12 – 18, 2021",1631404800,2021-09-12,vans,Vans,19,False
+"Sep 12 – 18, 2021",1631404800,2021-09-12,the_north_face,The North Face,2,False
+"Sep 12 – 18, 2021",1631404800,2021-09-12,supreme,Supreme,17,False
+"Sep 12 – 18, 2021",1631404800,2021-09-12,timberland,Timberland,4,False
+"Sep 19 – 25, 2021",1632009600,2021-09-19,dickies,Dickies,4,False
+"Sep 19 – 25, 2021",1632009600,2021-09-19,vans,Vans,20,False
+"Sep 19 – 25, 2021",1632009600,2021-09-19,the_north_face,The North Face,2,False
+"Sep 19 – 25, 2021",1632009600,2021-09-19,supreme,Supreme,19,False
+"Sep 19 – 25, 2021",1632009600,2021-09-19,timberland,Timberland,5,False
+"Sep 26 – Oct 2, 2021",1632614400,2021-09-26,dickies,Dickies,4,False
+"Sep 26 – Oct 2, 2021",1632614400,2021-09-26,vans,Vans,23,False
+"Sep 26 – Oct 2, 2021",1632614400,2021-09-26,the_north_face,The North Face,2,False
+"Sep 26 – Oct 2, 2021",1632614400,2021-09-26,supreme,Supreme,18,False
+"Sep 26 – Oct 2, 2021",1632614400,2021-09-26,timberland,Timberland,5,False
+"Oct 3 – 9, 2021",1633219200,2021-10-03,dickies,Dickies,4,False
+"Oct 3 – 9, 2021",1633219200,2021-10-03,vans,Vans,23,False
+"Oct 3 – 9, 2021",1633219200,2021-10-03,the_north_face,The North Face,2,False
+"Oct 3 – 9, 2021",1633219200,2021-10-03,supreme,Supreme,19,False
+"Oct 3 – 9, 2021",1633219200,2021-10-03,timberland,Timberland,5,False
+"Oct 10 – 16, 2021",1633824000,2021-10-10,dickies,Dickies,4,False
+"Oct 10 – 16, 2021",1633824000,2021-10-10,vans,Vans,23,False
+"Oct 10 – 16, 2021",1633824000,2021-10-10,the_north_face,The North Face,2,False
+"Oct 10 – 16, 2021",1633824000,2021-10-10,supreme,Supreme,17,False
+"Oct 10 – 16, 2021",1633824000,2021-10-10,timberland,Timberland,5,False
+"Oct 17 – 23, 2021",1634428800,2021-10-17,dickies,Dickies,4,False
+"Oct 17 – 23, 2021",1634428800,2021-10-17,vans,Vans,21,False
+"Oct 17 – 23, 2021",1634428800,2021-10-17,the_north_face,The North Face,3,False
+"Oct 17 – 23, 2021",1634428800,2021-10-17,supreme,Supreme,18,False
+"Oct 17 – 23, 2021",1634428800,2021-10-17,timberland,Timberland,6,False
+"Oct 24 – 30, 2021",1635033600,2021-10-24,dickies,Dickies,4,False
+"Oct 24 – 30, 2021",1635033600,2021-10-24,vans,Vans,19,False
+"Oct 24 – 30, 2021",1635033600,2021-10-24,the_north_face,The North Face,3,False
+"Oct 24 – 30, 2021",1635033600,2021-10-24,supreme,Supreme,17,False
+"Oct 24 – 30, 2021",1635033600,2021-10-24,timberland,Timberland,7,False
+"Oct 31 – Nov 6, 2021",1635638400,2021-10-31,dickies,Dickies,4,False
+"Oct 31 – Nov 6, 2021",1635638400,2021-10-31,vans,Vans,19,False
+"Oct 31 – Nov 6, 2021",1635638400,2021-10-31,the_north_face,The North Face,3,False
+"Oct 31 – Nov 6, 2021",1635638400,2021-10-31,supreme,Supreme,20,False
+"Oct 31 – Nov 6, 2021",1635638400,2021-10-31,timberland,Timberland,7,False
+"Nov 7 – 13, 2021",1636243200,2021-11-07,dickies,Dickies,4,False
+"Nov 7 – 13, 2021",1636243200,2021-11-07,vans,Vans,22,False
+"Nov 7 – 13, 2021",1636243200,2021-11-07,the_north_face,The North Face,4,False
+"Nov 7 – 13, 2021",1636243200,2021-11-07,supreme,Supreme,21,False
+"Nov 7 – 13, 2021",1636243200,2021-11-07,timberland,Timberland,7,False
+"Nov 14 – 20, 2021",1636848000,2021-11-14,dickies,Dickies,4,False
+"Nov 14 – 20, 2021",1636848000,2021-11-14,vans,Vans,22,False
+"Nov 14 – 20, 2021",1636848000,2021-11-14,the_north_face,The North Face,4,False
+"Nov 14 – 20, 2021",1636848000,2021-11-14,supreme,Supreme,19,False
+"Nov 14 – 20, 2021",1636848000,2021-11-14,timberland,Timberland,8,False
+"Nov 21 – 27, 2021",1637452800,2021-11-21,dickies,Dickies,5,False
+"Nov 21 – 27, 2021",1637452800,2021-11-21,vans,Vans,30,False
+"Nov 21 – 27, 2021",1637452800,2021-11-21,the_north_face,The North Face,6,False
+"Nov 21 – 27, 2021",1637452800,2021-11-21,supreme,Supreme,16,False
+"Nov 21 – 27, 2021",1637452800,2021-11-21,timberland,Timberland,12,False
+"Nov 28 – Dec 4, 2021",1638057600,2021-11-28,dickies,Dickies,5,False
+"Nov 28 – Dec 4, 2021",1638057600,2021-11-28,vans,Vans,29,False
+"Nov 28 – Dec 4, 2021",1638057600,2021-11-28,the_north_face,The North Face,5,False
+"Nov 28 – Dec 4, 2021",1638057600,2021-11-28,supreme,Supreme,28,False
+"Nov 28 – Dec 4, 2021",1638057600,2021-11-28,timberland,Timberland,10,False
+"Dec 5 – 11, 2021",1638662400,2021-12-05,dickies,Dickies,5,False
+"Dec 5 – 11, 2021",1638662400,2021-12-05,vans,Vans,28,False
+"Dec 5 – 11, 2021",1638662400,2021-12-05,the_north_face,The North Face,4,False
+"Dec 5 – 11, 2021",1638662400,2021-12-05,supreme,Supreme,26,False
+"Dec 5 – 11, 2021",1638662400,2021-12-05,timberland,Timberland,9,False
+"Dec 12 – 18, 2021",1639267200,2021-12-12,dickies,Dickies,4,False
+"Dec 12 – 18, 2021",1639267200,2021-12-12,vans,Vans,28,False
+"Dec 12 – 18, 2021",1639267200,2021-12-12,the_north_face,The North Face,4,False
+"Dec 12 – 18, 2021",1639267200,2021-12-12,supreme,Supreme,21,False
+"Dec 12 – 18, 2021",1639267200,2021-12-12,timberland,Timberland,9,False
+"Dec 19 – 25, 2021",1639872000,2021-12-19,dickies,Dickies,4,False
+"Dec 19 – 25, 2021",1639872000,2021-12-19,vans,Vans,26,False
+"Dec 19 – 25, 2021",1639872000,2021-12-19,the_north_face,The North Face,4,False
+"Dec 19 – 25, 2021",1639872000,2021-12-19,supreme,Supreme,18,False
+"Dec 19 – 25, 2021",1639872000,2021-12-19,timberland,Timberland,9,False
+"Dec 26, 2021 – Jan 1, 2022",1640476800,2021-12-26,dickies,Dickies,4,False
+"Dec 26, 2021 – Jan 1, 2022",1640476800,2021-12-26,vans,Vans,22,False
+"Dec 26, 2021 – Jan 1, 2022",1640476800,2021-12-26,the_north_face,The North Face,4,False
+"Dec 26, 2021 – Jan 1, 2022",1640476800,2021-12-26,supreme,Supreme,17,False
+"Dec 26, 2021 – Jan 1, 2022",1640476800,2021-12-26,timberland,Timberland,7,False
+"Jan 2 – 8, 2022",1641081600,2022-01-02,dickies,Dickies,3,False
+"Jan 2 – 8, 2022",1641081600,2022-01-02,vans,Vans,19,False
+"Jan 2 – 8, 2022",1641081600,2022-01-02,the_north_face,The North Face,4,False
+"Jan 2 – 8, 2022",1641081600,2022-01-02,supreme,Supreme,33,False
+"Jan 2 – 8, 2022",1641081600,2022-01-02,timberland,Timberland,6,False
+"Jan 9 – 15, 2022",1641686400,2022-01-09,dickies,Dickies,3,False
+"Jan 9 – 15, 2022",1641686400,2022-01-09,vans,Vans,17,False
+"Jan 9 – 15, 2022",1641686400,2022-01-09,the_north_face,The North Face,3,False
+"Jan 9 – 15, 2022",1641686400,2022-01-09,supreme,Supreme,62,False
+"Jan 9 – 15, 2022",1641686400,2022-01-09,timberland,Timberland,6,False
+"Jan 16 – 22, 2022",1642291200,2022-01-16,dickies,Dickies,3,False
+"Jan 16 – 22, 2022",1642291200,2022-01-16,vans,Vans,16,False
+"Jan 16 – 22, 2022",1642291200,2022-01-16,the_north_face,The North Face,3,False
+"Jan 16 – 22, 2022",1642291200,2022-01-16,supreme,Supreme,23,False
+"Jan 16 – 22, 2022",1642291200,2022-01-16,timberland,Timberland,5,False
+"Jan 23 – 29, 2022",1642896000,2022-01-23,dickies,Dickies,3,False
+"Jan 23 – 29, 2022",1642896000,2022-01-23,vans,Vans,17,False
+"Jan 23 – 29, 2022",1642896000,2022-01-23,the_north_face,The North Face,3,False
+"Jan 23 – 29, 2022",1642896000,2022-01-23,supreme,Supreme,39,False
+"Jan 23 – 29, 2022",1642896000,2022-01-23,timberland,Timberland,5,False
+"Jan 30 – Feb 5, 2022",1643500800,2022-01-30,dickies,Dickies,3,False
+"Jan 30 – Feb 5, 2022",1643500800,2022-01-30,vans,Vans,19,False
+"Jan 30 – Feb 5, 2022",1643500800,2022-01-30,the_north_face,The North Face,3,False
+"Jan 30 – Feb 5, 2022",1643500800,2022-01-30,supreme,Supreme,24,False
+"Jan 30 – Feb 5, 2022",1643500800,2022-01-30,timberland,Timberland,5,False
+"Feb 6 – 12, 2022",1644105600,2022-02-06,dickies,Dickies,3,False
+"Feb 6 – 12, 2022",1644105600,2022-02-06,vans,Vans,19,False
+"Feb 6 – 12, 2022",1644105600,2022-02-06,the_north_face,The North Face,3,False
+"Feb 6 – 12, 2022",1644105600,2022-02-06,supreme,Supreme,21,False
+"Feb 6 – 12, 2022",1644105600,2022-02-06,timberland,Timberland,4,False
+"Feb 13 – 19, 2022",1644710400,2022-02-13,dickies,Dickies,4,False
+"Feb 13 – 19, 2022",1644710400,2022-02-13,vans,Vans,18,False
+"Feb 13 – 19, 2022",1644710400,2022-02-13,the_north_face,The North Face,2,False
+"Feb 13 – 19, 2022",1644710400,2022-02-13,supreme,Supreme,22,False
+"Feb 13 – 19, 2022",1644710400,2022-02-13,timberland,Timberland,4,False
+"Feb 20 – 26, 2022",1645315200,2022-02-20,dickies,Dickies,4,False
+"Feb 20 – 26, 2022",1645315200,2022-02-20,vans,Vans,21,False
+"Feb 20 – 26, 2022",1645315200,2022-02-20,the_north_face,The North Face,2,False
+"Feb 20 – 26, 2022",1645315200,2022-02-20,supreme,Supreme,28,False
+"Feb 20 – 26, 2022",1645315200,2022-02-20,timberland,Timberland,4,False
+"Feb 27 – Mar 5, 2022",1645920000,2022-02-27,dickies,Dickies,4,False
+"Feb 27 – Mar 5, 2022",1645920000,2022-02-27,vans,Vans,19,False
+"Feb 27 – Mar 5, 2022",1645920000,2022-02-27,the_north_face,The North Face,2,False
+"Feb 27 – Mar 5, 2022",1645920000,2022-02-27,supreme,Supreme,25,False
+"Feb 27 – Mar 5, 2022",1645920000,2022-02-27,timberland,Timberland,3,False
+"Mar 6 – 12, 2022",1646524800,2022-03-06,dickies,Dickies,4,False
+"Mar 6 – 12, 2022",1646524800,2022-03-06,vans,Vans,20,False
+"Mar 6 – 12, 2022",1646524800,2022-03-06,the_north_face,The North Face,2,False
+"Mar 6 – 12, 2022",1646524800,2022-03-06,supreme,Supreme,24,False
+"Mar 6 – 12, 2022",1646524800,2022-03-06,timberland,Timberland,3,False
+"Mar 13 – 19, 2022",1647129600,2022-03-13,dickies,Dickies,5,False
+"Mar 13 – 19, 2022",1647129600,2022-03-13,vans,Vans,21,False
+"Mar 13 – 19, 2022",1647129600,2022-03-13,the_north_face,The North Face,2,False
+"Mar 13 – 19, 2022",1647129600,2022-03-13,supreme,Supreme,19,False
+"Mar 13 – 19, 2022",1647129600,2022-03-13,timberland,Timberland,3,False
+"Mar 20 – 26, 2022",1647734400,2022-03-20,dickies,Dickies,4,False
+"Mar 20 – 26, 2022",1647734400,2022-03-20,vans,Vans,22,False
+"Mar 20 – 26, 2022",1647734400,2022-03-20,the_north_face,The North Face,2,False
+"Mar 20 – 26, 2022",1647734400,2022-03-20,supreme,Supreme,50,False
+"Mar 20 – 26, 2022",1647734400,2022-03-20,timberland,Timberland,3,False
+"Mar 27 – Apr 2, 2022",1648339200,2022-03-27,dickies,Dickies,4,False
+"Mar 27 – Apr 2, 2022",1648339200,2022-03-27,vans,Vans,20,False
+"Mar 27 – Apr 2, 2022",1648339200,2022-03-27,the_north_face,The North Face,2,False
+"Mar 27 – Apr 2, 2022",1648339200,2022-03-27,supreme,Supreme,30,False
+"Mar 27 – Apr 2, 2022",1648339200,2022-03-27,timberland,Timberland,3,False
+"Apr 3 – 9, 2022",1648944000,2022-04-03,dickies,Dickies,4,False
+"Apr 3 – 9, 2022",1648944000,2022-04-03,vans,Vans,19,False
+"Apr 3 – 9, 2022",1648944000,2022-04-03,the_north_face,The North Face,2,False
+"Apr 3 – 9, 2022",1648944000,2022-04-03,supreme,Supreme,38,False
+"Apr 3 – 9, 2022",1648944000,2022-04-03,timberland,Timberland,2,False
+"Apr 10 – 16, 2022",1649548800,2022-04-10,dickies,Dickies,4,False
+"Apr 10 – 16, 2022",1649548800,2022-04-10,vans,Vans,20,False
+"Apr 10 – 16, 2022",1649548800,2022-04-10,the_north_face,The North Face,1,False
+"Apr 10 – 16, 2022",1649548800,2022-04-10,supreme,Supreme,24,False
+"Apr 10 – 16, 2022",1649548800,2022-04-10,timberland,Timberland,3,False
+"Apr 17 – 23, 2022",1650153600,2022-04-17,dickies,Dickies,4,False
+"Apr 17 – 23, 2022",1650153600,2022-04-17,vans,Vans,19,False
+"Apr 17 – 23, 2022",1650153600,2022-04-17,the_north_face,The North Face,1,False
+"Apr 17 – 23, 2022",1650153600,2022-04-17,supreme,Supreme,25,False
+"Apr 17 – 23, 2022",1650153600,2022-04-17,timberland,Timberland,2,False
+"Apr 24 – 30, 2022",1650758400,2022-04-24,dickies,Dickies,3,False
+"Apr 24 – 30, 2022",1650758400,2022-04-24,vans,Vans,18,False
+"Apr 24 – 30, 2022",1650758400,2022-04-24,the_north_face,The North Face,1,False
+"Apr 24 – 30, 2022",1650758400,2022-04-24,supreme,Supreme,26,False
+"Apr 24 – 30, 2022",1650758400,2022-04-24,timberland,Timberland,2,False
+"May 1 – 7, 2022",1651363200,2022-05-01,dickies,Dickies,4,False
+"May 1 – 7, 2022",1651363200,2022-05-01,vans,Vans,19,False
+"May 1 – 7, 2022",1651363200,2022-05-01,the_north_face,The North Face,1,False
+"May 1 – 7, 2022",1651363200,2022-05-01,supreme,Supreme,62,False
+"May 1 – 7, 2022",1651363200,2022-05-01,timberland,Timberland,2,False
+"May 8 – 14, 2022",1651968000,2022-05-08,dickies,Dickies,4,False
+"May 8 – 14, 2022",1651968000,2022-05-08,vans,Vans,17,False
+"May 8 – 14, 2022",1651968000,2022-05-08,the_north_face,The North Face,1,False
+"May 8 – 14, 2022",1651968000,2022-05-08,supreme,Supreme,32,False
+"May 8 – 14, 2022",1651968000,2022-05-08,timberland,Timberland,2,False
+"May 15 – 21, 2022",1652572800,2022-05-15,dickies,Dickies,4,False
+"May 15 – 21, 2022",1652572800,2022-05-15,vans,Vans,18,False
+"May 15 – 21, 2022",1652572800,2022-05-15,the_north_face,The North Face,1,False
+"May 15 – 21, 2022",1652572800,2022-05-15,supreme,Supreme,26,False
+"May 15 – 21, 2022",1652572800,2022-05-15,timberland,Timberland,2,False
+"May 22 – 28, 2022",1653177600,2022-05-22,dickies,Dickies,3,False
+"May 22 – 28, 2022",1653177600,2022-05-22,vans,Vans,18,False
+"May 22 – 28, 2022",1653177600,2022-05-22,the_north_face,The North Face,1,False
+"May 22 – 28, 2022",1653177600,2022-05-22,supreme,Supreme,22,False
+"May 22 – 28, 2022",1653177600,2022-05-22,timberland,Timberland,2,False
+"May 29 – Jun 4, 2022",1653782400,2022-05-29,dickies,Dickies,4,False
+"May 29 – Jun 4, 2022",1653782400,2022-05-29,vans,Vans,18,False
+"May 29 – Jun 4, 2022",1653782400,2022-05-29,the_north_face,The North Face,1,False
+"May 29 – Jun 4, 2022",1653782400,2022-05-29,supreme,Supreme,18,False
+"May 29 – Jun 4, 2022",1653782400,2022-05-29,timberland,Timberland,2,False
+"Jun 5 – 11, 2022",1654387200,2022-06-05,dickies,Dickies,4,False
+"Jun 5 – 11, 2022",1654387200,2022-06-05,vans,Vans,19,False
+"Jun 5 – 11, 2022",1654387200,2022-06-05,the_north_face,The North Face,1,False
+"Jun 5 – 11, 2022",1654387200,2022-06-05,supreme,Supreme,24,False
+"Jun 5 – 11, 2022",1654387200,2022-06-05,timberland,Timberland,2,False
+"Jun 12 – 18, 2022",1654992000,2022-06-12,dickies,Dickies,3,False
+"Jun 12 – 18, 2022",1654992000,2022-06-12,vans,Vans,18,False
+"Jun 12 – 18, 2022",1654992000,2022-06-12,the_north_face,The North Face,1,False
+"Jun 12 – 18, 2022",1654992000,2022-06-12,supreme,Supreme,22,False
+"Jun 12 – 18, 2022",1654992000,2022-06-12,timberland,Timberland,2,False
+"Jun 19 – 25, 2022",1655596800,2022-06-19,dickies,Dickies,4,False
+"Jun 19 – 25, 2022",1655596800,2022-06-19,vans,Vans,19,False
+"Jun 19 – 25, 2022",1655596800,2022-06-19,the_north_face,The North Face,1,False
+"Jun 19 – 25, 2022",1655596800,2022-06-19,supreme,Supreme,100,False
+"Jun 19 – 25, 2022",1655596800,2022-06-19,timberland,Timberland,2,False
+"Jun 26 – Jul 2, 2022",1656201600,2022-06-26,dickies,Dickies,3,False
+"Jun 26 – Jul 2, 2022",1656201600,2022-06-26,vans,Vans,19,False
+"Jun 26 – Jul 2, 2022",1656201600,2022-06-26,the_north_face,The North Face,1,False
+"Jun 26 – Jul 2, 2022",1656201600,2022-06-26,supreme,Supreme,86,False
+"Jun 26 – Jul 2, 2022",1656201600,2022-06-26,timberland,Timberland,2,False
+"Jul 3 – 9, 2022",1656806400,2022-07-03,dickies,Dickies,4,False
+"Jul 3 – 9, 2022",1656806400,2022-07-03,vans,Vans,20,False
+"Jul 3 – 9, 2022",1656806400,2022-07-03,the_north_face,The North Face,1,False
+"Jul 3 – 9, 2022",1656806400,2022-07-03,supreme,Supreme,33,False
+"Jul 3 – 9, 2022",1656806400,2022-07-03,timberland,Timberland,2,False
+"Jul 10 – 16, 2022",1657411200,2022-07-10,dickies,Dickies,4,False
+"Jul 10 – 16, 2022",1657411200,2022-07-10,vans,Vans,20,False
+"Jul 10 – 16, 2022",1657411200,2022-07-10,the_north_face,The North Face,1,False
+"Jul 10 – 16, 2022",1657411200,2022-07-10,supreme,Supreme,21,False
+"Jul 10 – 16, 2022",1657411200,2022-07-10,timberland,Timberland,3,False
+"Jul 17 – 23, 2022",1658016000,2022-07-17,dickies,Dickies,4,False
+"Jul 17 – 23, 2022",1658016000,2022-07-17,vans,Vans,21,False
+"Jul 17 – 23, 2022",1658016000,2022-07-17,the_north_face,The North Face,2,False
+"Jul 17 – 23, 2022",1658016000,2022-07-17,supreme,Supreme,20,False
+"Jul 17 – 23, 2022",1658016000,2022-07-17,timberland,Timberland,2,False
+"Jul 24 – 30, 2022",1658620800,2022-07-24,dickies,Dickies,4,False
+"Jul 24 – 30, 2022",1658620800,2022-07-24,vans,Vans,23,False
+"Jul 24 – 30, 2022",1658620800,2022-07-24,the_north_face,The North Face,2,False
+"Jul 24 – 30, 2022",1658620800,2022-07-24,supreme,Supreme,19,False
+"Jul 24 – 30, 2022",1658620800,2022-07-24,timberland,Timberland,2,False
+"Jul 31 – Aug 6, 2022",1659225600,2022-07-31,dickies,Dickies,5,False
+"Jul 31 – Aug 6, 2022",1659225600,2022-07-31,vans,Vans,24,False
+"Jul 31 – Aug 6, 2022",1659225600,2022-07-31,the_north_face,The North Face,2,False
+"Jul 31 – Aug 6, 2022",1659225600,2022-07-31,supreme,Supreme,16,False
+"Jul 31 – Aug 6, 2022",1659225600,2022-07-31,timberland,Timberland,2,False
+"Aug 7 – 13, 2022",1659830400,2022-08-07,dickies,Dickies,4,False
+"Aug 7 – 13, 2022",1659830400,2022-08-07,vans,Vans,23,False
+"Aug 7 – 13, 2022",1659830400,2022-08-07,the_north_face,The North Face,2,False
+"Aug 7 – 13, 2022",1659830400,2022-08-07,supreme,Supreme,15,False
+"Aug 7 – 13, 2022",1659830400,2022-08-07,timberland,Timberland,3,False
+"Aug 14 – 20, 2022",1660435200,2022-08-14,dickies,Dickies,4,False
+"Aug 14 – 20, 2022",1660435200,2022-08-14,vans,Vans,22,False
+"Aug 14 – 20, 2022",1660435200,2022-08-14,the_north_face,The North Face,2,False
+"Aug 14 – 20, 2022",1660435200,2022-08-14,supreme,Supreme,16,False
+"Aug 14 – 20, 2022",1660435200,2022-08-14,timberland,Timberland,2,False
+"Aug 21 – 27, 2022",1661040000,2022-08-21,dickies,Dickies,4,False
+"Aug 21 – 27, 2022",1661040000,2022-08-21,vans,Vans,20,False
+"Aug 21 – 27, 2022",1661040000,2022-08-21,the_north_face,The North Face,2,False
+"Aug 21 – 27, 2022",1661040000,2022-08-21,supreme,Supreme,18,False
+"Aug 21 – 27, 2022",1661040000,2022-08-21,timberland,Timberland,3,False
+"Aug 28 – Sep 3, 2022",1661644800,2022-08-28,dickies,Dickies,4,False
+"Aug 28 – Sep 3, 2022",1661644800,2022-08-28,vans,Vans,18,False
+"Aug 28 – Sep 3, 2022",1661644800,2022-08-28,the_north_face,The North Face,2,False
+"Aug 28 – Sep 3, 2022",1661644800,2022-08-28,supreme,Supreme,18,False
+"Aug 28 – Sep 3, 2022",1661644800,2022-08-28,timberland,Timberland,3,False
+"Sep 4 – 10, 2022",1662249600,2022-09-04,dickies,Dickies,4,False
+"Sep 4 – 10, 2022",1662249600,2022-09-04,vans,Vans,18,False
+"Sep 4 – 10, 2022",1662249600,2022-09-04,the_north_face,The North Face,2,False
+"Sep 4 – 10, 2022",1662249600,2022-09-04,supreme,Supreme,18,False
+"Sep 4 – 10, 2022",1662249600,2022-09-04,timberland,Timberland,3,False
+"Sep 11 – 17, 2022",1662854400,2022-09-11,dickies,Dickies,3,False
+"Sep 11 – 17, 2022",1662854400,2022-09-11,vans,Vans,17,False
+"Sep 11 – 17, 2022",1662854400,2022-09-11,the_north_face,The North Face,2,False
+"Sep 11 – 17, 2022",1662854400,2022-09-11,supreme,Supreme,20,False
+"Sep 11 – 17, 2022",1662854400,2022-09-11,timberland,Timberland,3,False
+"Sep 18 – 24, 2022",1663459200,2022-09-18,dickies,Dickies,3,False
+"Sep 18 – 24, 2022",1663459200,2022-09-18,vans,Vans,16,False
+"Sep 18 – 24, 2022",1663459200,2022-09-18,the_north_face,The North Face,2,False
+"Sep 18 – 24, 2022",1663459200,2022-09-18,supreme,Supreme,20,False
+"Sep 18 – 24, 2022",1663459200,2022-09-18,timberland,Timberland,4,False
+"Sep 25 – Oct 1, 2022",1664064000,2022-09-25,dickies,Dickies,4,False
+"Sep 25 – Oct 1, 2022",1664064000,2022-09-25,vans,Vans,16,False
+"Sep 25 – Oct 1, 2022",1664064000,2022-09-25,the_north_face,The North Face,2,False
+"Sep 25 – Oct 1, 2022",1664064000,2022-09-25,supreme,Supreme,21,False
+"Sep 25 – Oct 1, 2022",1664064000,2022-09-25,timberland,Timberland,4,False
+"Oct 2 – 8, 2022",1664668800,2022-10-02,dickies,Dickies,4,False
+"Oct 2 – 8, 2022",1664668800,2022-10-02,vans,Vans,15,False
+"Oct 2 – 8, 2022",1664668800,2022-10-02,the_north_face,The North Face,2,False
+"Oct 2 – 8, 2022",1664668800,2022-10-02,supreme,Supreme,24,False
+"Oct 2 – 8, 2022",1664668800,2022-10-02,timberland,Timberland,5,False
+"Oct 9 – 15, 2022",1665273600,2022-10-09,dickies,Dickies,4,False
+"Oct 9 – 15, 2022",1665273600,2022-10-09,vans,Vans,15,False
+"Oct 9 – 15, 2022",1665273600,2022-10-09,the_north_face,The North Face,3,False
+"Oct 9 – 15, 2022",1665273600,2022-10-09,supreme,Supreme,23,False
+"Oct 9 – 15, 2022",1665273600,2022-10-09,timberland,Timberland,5,False
+"Oct 16 – 22, 2022",1665878400,2022-10-16,dickies,Dickies,4,False
+"Oct 16 – 22, 2022",1665878400,2022-10-16,vans,Vans,16,False
+"Oct 16 – 22, 2022",1665878400,2022-10-16,the_north_face,The North Face,3,False
+"Oct 16 – 22, 2022",1665878400,2022-10-16,supreme,Supreme,23,False
+"Oct 16 – 22, 2022",1665878400,2022-10-16,timberland,Timberland,5,False
+"Oct 23 – 29, 2022",1666483200,2022-10-23,dickies,Dickies,4,False
+"Oct 23 – 29, 2022",1666483200,2022-10-23,vans,Vans,15,False
+"Oct 23 – 29, 2022",1666483200,2022-10-23,the_north_face,The North Face,3,False
+"Oct 23 – 29, 2022",1666483200,2022-10-23,supreme,Supreme,28,False
+"Oct 23 – 29, 2022",1666483200,2022-10-23,timberland,Timberland,5,False
+"Oct 30 – Nov 5, 2022",1667088000,2022-10-30,dickies,Dickies,4,False
+"Oct 30 – Nov 5, 2022",1667088000,2022-10-30,vans,Vans,15,False
+"Oct 30 – Nov 5, 2022",1667088000,2022-10-30,the_north_face,The North Face,3,False
+"Oct 30 – Nov 5, 2022",1667088000,2022-10-30,supreme,Supreme,28,False
+"Oct 30 – Nov 5, 2022",1667088000,2022-10-30,timberland,Timberland,5,False
+"Nov 6 – 12, 2022",1667692800,2022-11-06,dickies,Dickies,4,False
+"Nov 6 – 12, 2022",1667692800,2022-11-06,vans,Vans,30,False
+"Nov 6 – 12, 2022",1667692800,2022-11-06,the_north_face,The North Face,3,False
+"Nov 6 – 12, 2022",1667692800,2022-11-06,supreme,Supreme,28,False
+"Nov 6 – 12, 2022",1667692800,2022-11-06,timberland,Timberland,5,False
+"Nov 13 – 19, 2022",1668297600,2022-11-13,dickies,Dickies,5,False
+"Nov 13 – 19, 2022",1668297600,2022-11-13,vans,Vans,24,False
+"Nov 13 – 19, 2022",1668297600,2022-11-13,the_north_face,The North Face,5,False
+"Nov 13 – 19, 2022",1668297600,2022-11-13,supreme,Supreme,23,False
+"Nov 13 – 19, 2022",1668297600,2022-11-13,timberland,Timberland,7,False
+"Nov 20 – 26, 2022",1668902400,2022-11-20,dickies,Dickies,5,False
+"Nov 20 – 26, 2022",1668902400,2022-11-20,vans,Vans,28,False
+"Nov 20 – 26, 2022",1668902400,2022-11-20,the_north_face,The North Face,7,False
+"Nov 20 – 26, 2022",1668902400,2022-11-20,supreme,Supreme,19,False
+"Nov 20 – 26, 2022",1668902400,2022-11-20,timberland,Timberland,9,False
+"Nov 27 – Dec 3, 2022",1669507200,2022-11-27,dickies,Dickies,4,False
+"Nov 27 – Dec 3, 2022",1669507200,2022-11-27,vans,Vans,22,False
+"Nov 27 – Dec 3, 2022",1669507200,2022-11-27,the_north_face,The North Face,5,False
+"Nov 27 – Dec 3, 2022",1669507200,2022-11-27,supreme,Supreme,22,False
+"Nov 27 – Dec 3, 2022",1669507200,2022-11-27,timberland,Timberland,7,False
+"Dec 4 – 10, 2022",1670112000,2022-12-04,dickies,Dickies,4,False
+"Dec 4 – 10, 2022",1670112000,2022-12-04,vans,Vans,21,False
+"Dec 4 – 10, 2022",1670112000,2022-12-04,the_north_face,The North Face,4,False
+"Dec 4 – 10, 2022",1670112000,2022-12-04,supreme,Supreme,28,False
+"Dec 4 – 10, 2022",1670112000,2022-12-04,timberland,Timberland,7,False
+"Dec 11 – 17, 2022",1670716800,2022-12-11,dickies,Dickies,4,False
+"Dec 11 – 17, 2022",1670716800,2022-12-11,vans,Vans,23,False
+"Dec 11 – 17, 2022",1670716800,2022-12-11,the_north_face,The North Face,5,False
+"Dec 11 – 17, 2022",1670716800,2022-12-11,supreme,Supreme,26,False
+"Dec 11 – 17, 2022",1670716800,2022-12-11,timberland,Timberland,7,False
+"Dec 18 – 24, 2022",1671321600,2022-12-18,dickies,Dickies,4,False
+"Dec 18 – 24, 2022",1671321600,2022-12-18,vans,Vans,21,False
+"Dec 18 – 24, 2022",1671321600,2022-12-18,the_north_face,The North Face,5,False
+"Dec 18 – 24, 2022",1671321600,2022-12-18,supreme,Supreme,17,False
+"Dec 18 – 24, 2022",1671321600,2022-12-18,timberland,Timberland,7,False
+"Dec 25 – 31, 2022",1671926400,2022-12-25,dickies,Dickies,4,False
+"Dec 25 – 31, 2022",1671926400,2022-12-25,vans,Vans,20,False
+"Dec 25 – 31, 2022",1671926400,2022-12-25,the_north_face,The North Face,5,False
+"Dec 25 – 31, 2022",1671926400,2022-12-25,supreme,Supreme,16,False
+"Dec 25 – 31, 2022",1671926400,2022-12-25,timberland,Timberland,7,False
+"Jan 1 – 7, 2023",1672531200,2023-01-01,dickies,Dickies,3,False
+"Jan 1 – 7, 2023",1672531200,2023-01-01,vans,Vans,16,False
+"Jan 1 – 7, 2023",1672531200,2023-01-01,the_north_face,The North Face,3,False
+"Jan 1 – 7, 2023",1672531200,2023-01-01,supreme,Supreme,18,False
+"Jan 1 – 7, 2023",1672531200,2023-01-01,timberland,Timberland,5,False
+"Jan 8 – 14, 2023",1673136000,2023-01-08,dickies,Dickies,3,False
+"Jan 8 – 14, 2023",1673136000,2023-01-08,vans,Vans,15,False
+"Jan 8 – 14, 2023",1673136000,2023-01-08,the_north_face,The North Face,3,False
+"Jan 8 – 14, 2023",1673136000,2023-01-08,supreme,Supreme,20,False
+"Jan 8 – 14, 2023",1673136000,2023-01-08,timberland,Timberland,4,False
+"Jan 15 – 21, 2023",1673740800,2023-01-15,dickies,Dickies,4,False
+"Jan 15 – 21, 2023",1673740800,2023-01-15,vans,Vans,16,False
+"Jan 15 – 21, 2023",1673740800,2023-01-15,the_north_face,The North Face,2,False
+"Jan 15 – 21, 2023",1673740800,2023-01-15,supreme,Supreme,20,False
+"Jan 15 – 21, 2023",1673740800,2023-01-15,timberland,Timberland,4,False
+"Jan 22 – 28, 2023",1674345600,2023-01-22,dickies,Dickies,3,False
+"Jan 22 – 28, 2023",1674345600,2023-01-22,vans,Vans,15,False
+"Jan 22 – 28, 2023",1674345600,2023-01-22,the_north_face,The North Face,2,False
+"Jan 22 – 28, 2023",1674345600,2023-01-22,supreme,Supreme,20,False
+"Jan 22 – 28, 2023",1674345600,2023-01-22,timberland,Timberland,4,False
+"Jan 29 – Feb 4, 2023",1674950400,2023-01-29,dickies,Dickies,4,False
+"Jan 29 – Feb 4, 2023",1674950400,2023-01-29,vans,Vans,15,False
+"Jan 29 – Feb 4, 2023",1674950400,2023-01-29,the_north_face,The North Face,2,False
+"Jan 29 – Feb 4, 2023",1674950400,2023-01-29,supreme,Supreme,20,False
+"Jan 29 – Feb 4, 2023",1674950400,2023-01-29,timberland,Timberland,3,False
+"Feb 5 – 11, 2023",1675555200,2023-02-05,dickies,Dickies,3,False
+"Feb 5 – 11, 2023",1675555200,2023-02-05,vans,Vans,15,False
+"Feb 5 – 11, 2023",1675555200,2023-02-05,the_north_face,The North Face,2,False
+"Feb 5 – 11, 2023",1675555200,2023-02-05,supreme,Supreme,21,False
+"Feb 5 – 11, 2023",1675555200,2023-02-05,timberland,Timberland,3,False
+"Feb 12 – 18, 2023",1676160000,2023-02-12,dickies,Dickies,3,False
+"Feb 12 – 18, 2023",1676160000,2023-02-12,vans,Vans,15,False
+"Feb 12 – 18, 2023",1676160000,2023-02-12,the_north_face,The North Face,2,False
+"Feb 12 – 18, 2023",1676160000,2023-02-12,supreme,Supreme,22,False
+"Feb 12 – 18, 2023",1676160000,2023-02-12,timberland,Timberland,3,False
+"Feb 19 – 25, 2023",1676764800,2023-02-19,dickies,Dickies,3,False
+"Feb 19 – 25, 2023",1676764800,2023-02-19,vans,Vans,16,False
+"Feb 19 – 25, 2023",1676764800,2023-02-19,the_north_face,The North Face,2,False
+"Feb 19 – 25, 2023",1676764800,2023-02-19,supreme,Supreme,24,False
+"Feb 19 – 25, 2023",1676764800,2023-02-19,timberland,Timberland,3,False
+"Feb 26 – Mar 4, 2023",1677369600,2023-02-26,dickies,Dickies,4,False
+"Feb 26 – Mar 4, 2023",1677369600,2023-02-26,vans,Vans,16,False
+"Feb 26 – Mar 4, 2023",1677369600,2023-02-26,the_north_face,The North Face,2,False
+"Feb 26 – Mar 4, 2023",1677369600,2023-02-26,supreme,Supreme,28,False
+"Feb 26 – Mar 4, 2023",1677369600,2023-02-26,timberland,Timberland,3,False
+"Mar 5 – 11, 2023",1677974400,2023-03-05,dickies,Dickies,4,False
+"Mar 5 – 11, 2023",1677974400,2023-03-05,vans,Vans,15,False
+"Mar 5 – 11, 2023",1677974400,2023-03-05,the_north_face,The North Face,2,False
+"Mar 5 – 11, 2023",1677974400,2023-03-05,supreme,Supreme,23,False
+"Mar 5 – 11, 2023",1677974400,2023-03-05,timberland,Timberland,3,False
+"Mar 12 – 18, 2023",1678579200,2023-03-12,dickies,Dickies,3,False
+"Mar 12 – 18, 2023",1678579200,2023-03-12,vans,Vans,16,False
+"Mar 12 – 18, 2023",1678579200,2023-03-12,the_north_face,The North Face,2,False
+"Mar 12 – 18, 2023",1678579200,2023-03-12,supreme,Supreme,20,False
+"Mar 12 – 18, 2023",1678579200,2023-03-12,timberland,Timberland,2,False
+"Mar 19 – 25, 2023",1679184000,2023-03-19,dickies,Dickies,4,False
+"Mar 19 – 25, 2023",1679184000,2023-03-19,vans,Vans,17,False
+"Mar 19 – 25, 2023",1679184000,2023-03-19,the_north_face,The North Face,2,False
+"Mar 19 – 25, 2023",1679184000,2023-03-19,supreme,Supreme,23,False
+"Mar 19 – 25, 2023",1679184000,2023-03-19,timberland,Timberland,2,False
+"Mar 26 – Apr 1, 2023",1679788800,2023-03-26,dickies,Dickies,4,False
+"Mar 26 – Apr 1, 2023",1679788800,2023-03-26,vans,Vans,16,False
+"Mar 26 – Apr 1, 2023",1679788800,2023-03-26,the_north_face,The North Face,2,False
+"Mar 26 – Apr 1, 2023",1679788800,2023-03-26,supreme,Supreme,22,False
+"Mar 26 – Apr 1, 2023",1679788800,2023-03-26,timberland,Timberland,2,False
+"Apr 2 – 8, 2023",1680393600,2023-04-02,dickies,Dickies,4,False
+"Apr 2 – 8, 2023",1680393600,2023-04-02,vans,Vans,16,False
+"Apr 2 – 8, 2023",1680393600,2023-04-02,the_north_face,The North Face,1,False
+"Apr 2 – 8, 2023",1680393600,2023-04-02,supreme,Supreme,36,False
+"Apr 2 – 8, 2023",1680393600,2023-04-02,timberland,Timberland,2,False
+"Apr 9 – 15, 2023",1680998400,2023-04-09,dickies,Dickies,4,False
+"Apr 9 – 15, 2023",1680998400,2023-04-09,vans,Vans,16,False
+"Apr 9 – 15, 2023",1680998400,2023-04-09,the_north_face,The North Face,1,False
+"Apr 9 – 15, 2023",1680998400,2023-04-09,supreme,Supreme,23,False
+"Apr 9 – 15, 2023",1680998400,2023-04-09,timberland,Timberland,2,False
+"Apr 16 – 22, 2023",1681603200,2023-04-16,dickies,Dickies,3,False
+"Apr 16 – 22, 2023",1681603200,2023-04-16,vans,Vans,16,False
+"Apr 16 – 22, 2023",1681603200,2023-04-16,the_north_face,The North Face,1,False
+"Apr 16 – 22, 2023",1681603200,2023-04-16,supreme,Supreme,27,False
+"Apr 16 – 22, 2023",1681603200,2023-04-16,timberland,Timberland,2,False
+"Apr 23 – 29, 2023",1682208000,2023-04-23,dickies,Dickies,3,False
+"Apr 23 – 29, 2023",1682208000,2023-04-23,vans,Vans,15,False
+"Apr 23 – 29, 2023",1682208000,2023-04-23,the_north_face,The North Face,1,False
+"Apr 23 – 29, 2023",1682208000,2023-04-23,supreme,Supreme,22,False
+"Apr 23 – 29, 2023",1682208000,2023-04-23,timberland,Timberland,2,False
+"Apr 30 – May 6, 2023",1682812800,2023-04-30,dickies,Dickies,3,False
+"Apr 30 – May 6, 2023",1682812800,2023-04-30,vans,Vans,15,False
+"Apr 30 – May 6, 2023",1682812800,2023-04-30,the_north_face,The North Face,1,False
+"Apr 30 – May 6, 2023",1682812800,2023-04-30,supreme,Supreme,23,False
+"Apr 30 – May 6, 2023",1682812800,2023-04-30,timberland,Timberland,2,False
+"May 7 – 13, 2023",1683417600,2023-05-07,dickies,Dickies,3,False
+"May 7 – 13, 2023",1683417600,2023-05-07,vans,Vans,14,False
+"May 7 – 13, 2023",1683417600,2023-05-07,the_north_face,The North Face,1,False
+"May 7 – 13, 2023",1683417600,2023-05-07,supreme,Supreme,20,False
+"May 7 – 13, 2023",1683417600,2023-05-07,timberland,Timberland,2,False
+"May 14 – 20, 2023",1684022400,2023-05-14,dickies,Dickies,3,False
+"May 14 – 20, 2023",1684022400,2023-05-14,vans,Vans,16,False
+"May 14 – 20, 2023",1684022400,2023-05-14,the_north_face,The North Face,1,False
+"May 14 – 20, 2023",1684022400,2023-05-14,supreme,Supreme,21,False
+"May 14 – 20, 2023",1684022400,2023-05-14,timberland,Timberland,2,False
+"May 21 – 27, 2023",1684627200,2023-05-21,dickies,Dickies,3,False
+"May 21 – 27, 2023",1684627200,2023-05-21,vans,Vans,15,False
+"May 21 – 27, 2023",1684627200,2023-05-21,the_north_face,The North Face,2,False
+"May 21 – 27, 2023",1684627200,2023-05-21,supreme,Supreme,19,False
+"May 21 – 27, 2023",1684627200,2023-05-21,timberland,Timberland,2,False
+"May 28 – Jun 3, 2023",1685232000,2023-05-28,dickies,Dickies,3,False
+"May 28 – Jun 3, 2023",1685232000,2023-05-28,vans,Vans,15,False
+"May 28 – Jun 3, 2023",1685232000,2023-05-28,the_north_face,The North Face,2,False
+"May 28 – Jun 3, 2023",1685232000,2023-05-28,supreme,Supreme,17,False
+"May 28 – Jun 3, 2023",1685232000,2023-05-28,timberland,Timberland,2,False
+"Jun 4 – 10, 2023",1685836800,2023-06-04,dickies,Dickies,3,False
+"Jun 4 – 10, 2023",1685836800,2023-06-04,vans,Vans,15,False
+"Jun 4 – 10, 2023",1685836800,2023-06-04,the_north_face,The North Face,1,False
+"Jun 4 – 10, 2023",1685836800,2023-06-04,supreme,Supreme,18,False
+"Jun 4 – 10, 2023",1685836800,2023-06-04,timberland,Timberland,2,False
+"Jun 11 – 17, 2023",1686441600,2023-06-11,dickies,Dickies,3,False
+"Jun 11 – 17, 2023",1686441600,2023-06-11,vans,Vans,16,False
+"Jun 11 – 17, 2023",1686441600,2023-06-11,the_north_face,The North Face,1,False
+"Jun 11 – 17, 2023",1686441600,2023-06-11,supreme,Supreme,22,False
+"Jun 11 – 17, 2023",1686441600,2023-06-11,timberland,Timberland,2,False
+"Jun 18 – 24, 2023",1687046400,2023-06-18,dickies,Dickies,3,False
+"Jun 18 – 24, 2023",1687046400,2023-06-18,vans,Vans,15,False
+"Jun 18 – 24, 2023",1687046400,2023-06-18,the_north_face,The North Face,1,False
+"Jun 18 – 24, 2023",1687046400,2023-06-18,supreme,Supreme,25,False
+"Jun 18 – 24, 2023",1687046400,2023-06-18,timberland,Timberland,2,False
+"Jun 25 – Jul 1, 2023",1687651200,2023-06-25,dickies,Dickies,3,False
+"Jun 25 – Jul 1, 2023",1687651200,2023-06-25,vans,Vans,15,False
+"Jun 25 – Jul 1, 2023",1687651200,2023-06-25,the_north_face,The North Face,1,False
+"Jun 25 – Jul 1, 2023",1687651200,2023-06-25,supreme,Supreme,70,False
+"Jun 25 – Jul 1, 2023",1687651200,2023-06-25,timberland,Timberland,2,False
+"Jul 2 – 8, 2023",1688256000,2023-07-02,dickies,Dickies,4,False
+"Jul 2 – 8, 2023",1688256000,2023-07-02,vans,Vans,15,False
+"Jul 2 – 8, 2023",1688256000,2023-07-02,the_north_face,The North Face,1,False
+"Jul 2 – 8, 2023",1688256000,2023-07-02,supreme,Supreme,26,False
+"Jul 2 – 8, 2023",1688256000,2023-07-02,timberland,Timberland,2,False
+"Jul 9 – 15, 2023",1688860800,2023-07-09,dickies,Dickies,3,False
+"Jul 9 – 15, 2023",1688860800,2023-07-09,vans,Vans,16,False
+"Jul 9 – 15, 2023",1688860800,2023-07-09,the_north_face,The North Face,2,False
+"Jul 9 – 15, 2023",1688860800,2023-07-09,supreme,Supreme,17,False
+"Jul 9 – 15, 2023",1688860800,2023-07-09,timberland,Timberland,2,False
+"Jul 16 – 22, 2023",1689465600,2023-07-16,dickies,Dickies,3,False
+"Jul 16 – 22, 2023",1689465600,2023-07-16,vans,Vans,16,False
+"Jul 16 – 22, 2023",1689465600,2023-07-16,the_north_face,The North Face,2,False
+"Jul 16 – 22, 2023",1689465600,2023-07-16,supreme,Supreme,16,False
+"Jul 16 – 22, 2023",1689465600,2023-07-16,timberland,Timberland,2,False
+"Jul 23 – 29, 2023",1690070400,2023-07-23,dickies,Dickies,4,False
+"Jul 23 – 29, 2023",1690070400,2023-07-23,vans,Vans,18,False
+"Jul 23 – 29, 2023",1690070400,2023-07-23,the_north_face,The North Face,2,False
+"Jul 23 – 29, 2023",1690070400,2023-07-23,supreme,Supreme,17,False
+"Jul 23 – 29, 2023",1690070400,2023-07-23,timberland,Timberland,2,False
+"Jul 30 – Aug 5, 2023",1690675200,2023-07-30,dickies,Dickies,4,False
+"Jul 30 – Aug 5, 2023",1690675200,2023-07-30,vans,Vans,20,False
+"Jul 30 – Aug 5, 2023",1690675200,2023-07-30,the_north_face,The North Face,2,False
+"Jul 30 – Aug 5, 2023",1690675200,2023-07-30,supreme,Supreme,14,False
+"Jul 30 – Aug 5, 2023",1690675200,2023-07-30,timberland,Timberland,2,False
+"Aug 6 – 12, 2023",1691280000,2023-08-06,dickies,Dickies,4,False
+"Aug 6 – 12, 2023",1691280000,2023-08-06,vans,Vans,20,False
+"Aug 6 – 12, 2023",1691280000,2023-08-06,the_north_face,The North Face,2,False
+"Aug 6 – 12, 2023",1691280000,2023-08-06,supreme,Supreme,16,False
+"Aug 6 – 12, 2023",1691280000,2023-08-06,timberland,Timberland,2,False
+"Aug 13 – 19, 2023",1691884800,2023-08-13,dickies,Dickies,4,False
+"Aug 13 – 19, 2023",1691884800,2023-08-13,vans,Vans,19,False
+"Aug 13 – 19, 2023",1691884800,2023-08-13,the_north_face,The North Face,2,False
+"Aug 13 – 19, 2023",1691884800,2023-08-13,supreme,Supreme,17,False
+"Aug 13 – 19, 2023",1691884800,2023-08-13,timberland,Timberland,3,False
+"Aug 20 – 26, 2023",1692489600,2023-08-20,dickies,Dickies,4,False
+"Aug 20 – 26, 2023",1692489600,2023-08-20,vans,Vans,17,False
+"Aug 20 – 26, 2023",1692489600,2023-08-20,the_north_face,The North Face,2,False
+"Aug 20 – 26, 2023",1692489600,2023-08-20,supreme,Supreme,16,False
+"Aug 20 – 26, 2023",1692489600,2023-08-20,timberland,Timberland,3,False
+"Aug 27 – Sep 2, 2023",1693094400,2023-08-27,dickies,Dickies,4,False
+"Aug 27 – Sep 2, 2023",1693094400,2023-08-27,vans,Vans,15,False
+"Aug 27 – Sep 2, 2023",1693094400,2023-08-27,the_north_face,The North Face,2,False
+"Aug 27 – Sep 2, 2023",1693094400,2023-08-27,supreme,Supreme,19,False
+"Aug 27 – Sep 2, 2023",1693094400,2023-08-27,timberland,Timberland,3,False
+"Sep 3 – 9, 2023",1693699200,2023-09-03,dickies,Dickies,3,False
+"Sep 3 – 9, 2023",1693699200,2023-09-03,vans,Vans,15,False
+"Sep 3 – 9, 2023",1693699200,2023-09-03,the_north_face,The North Face,2,False
+"Sep 3 – 9, 2023",1693699200,2023-09-03,supreme,Supreme,18,False
+"Sep 3 – 9, 2023",1693699200,2023-09-03,timberland,Timberland,3,False
+"Sep 10 – 16, 2023",1694304000,2023-09-10,dickies,Dickies,4,False
+"Sep 10 – 16, 2023",1694304000,2023-09-10,vans,Vans,14,False
+"Sep 10 – 16, 2023",1694304000,2023-09-10,the_north_face,The North Face,2,False
+"Sep 10 – 16, 2023",1694304000,2023-09-10,supreme,Supreme,19,False
+"Sep 10 – 16, 2023",1694304000,2023-09-10,timberland,Timberland,3,False
+"Sep 17 – 23, 2023",1694908800,2023-09-17,dickies,Dickies,3,False
+"Sep 17 – 23, 2023",1694908800,2023-09-17,vans,Vans,14,False
+"Sep 17 – 23, 2023",1694908800,2023-09-17,the_north_face,The North Face,2,False
+"Sep 17 – 23, 2023",1694908800,2023-09-17,supreme,Supreme,21,False
+"Sep 17 – 23, 2023",1694908800,2023-09-17,timberland,Timberland,3,False
+"Sep 24 – 30, 2023",1695513600,2023-09-24,dickies,Dickies,3,False
+"Sep 24 – 30, 2023",1695513600,2023-09-24,vans,Vans,13,False
+"Sep 24 – 30, 2023",1695513600,2023-09-24,the_north_face,The North Face,2,False
+"Sep 24 – 30, 2023",1695513600,2023-09-24,supreme,Supreme,19,False
+"Sep 24 – 30, 2023",1695513600,2023-09-24,timberland,Timberland,4,False
+"Oct 1 – 7, 2023",1696118400,2023-10-01,dickies,Dickies,3,False
+"Oct 1 – 7, 2023",1696118400,2023-10-01,vans,Vans,14,False
+"Oct 1 – 7, 2023",1696118400,2023-10-01,the_north_face,The North Face,2,False
+"Oct 1 – 7, 2023",1696118400,2023-10-01,supreme,Supreme,20,False
+"Oct 1 – 7, 2023",1696118400,2023-10-01,timberland,Timberland,4,False
+"Oct 8 – 14, 2023",1696723200,2023-10-08,dickies,Dickies,3,False
+"Oct 8 – 14, 2023",1696723200,2023-10-08,vans,Vans,15,False
+"Oct 8 – 14, 2023",1696723200,2023-10-08,the_north_face,The North Face,2,False
+"Oct 8 – 14, 2023",1696723200,2023-10-08,supreme,Supreme,19,False
+"Oct 8 – 14, 2023",1696723200,2023-10-08,timberland,Timberland,4,False
+"Oct 15 – 21, 2023",1697328000,2023-10-15,dickies,Dickies,4,False
+"Oct 15 – 21, 2023",1697328000,2023-10-15,vans,Vans,13,False
+"Oct 15 – 21, 2023",1697328000,2023-10-15,the_north_face,The North Face,3,False
+"Oct 15 – 21, 2023",1697328000,2023-10-15,supreme,Supreme,21,False
+"Oct 15 – 21, 2023",1697328000,2023-10-15,timberland,Timberland,5,False
+"Oct 22 – 28, 2023",1697932800,2023-10-22,dickies,Dickies,4,False
+"Oct 22 – 28, 2023",1697932800,2023-10-22,vans,Vans,13,False
+"Oct 22 – 28, 2023",1697932800,2023-10-22,the_north_face,The North Face,2,False
+"Oct 22 – 28, 2023",1697932800,2023-10-22,supreme,Supreme,20,False
+"Oct 22 – 28, 2023",1697932800,2023-10-22,timberland,Timberland,4,False
+"Oct 29 – Nov 4, 2023",1698537600,2023-10-29,dickies,Dickies,3,False
+"Oct 29 – Nov 4, 2023",1698537600,2023-10-29,vans,Vans,13,False
+"Oct 29 – Nov 4, 2023",1698537600,2023-10-29,the_north_face,The North Face,4,False
+"Oct 29 – Nov 4, 2023",1698537600,2023-10-29,supreme,Supreme,19,False
+"Oct 29 – Nov 4, 2023",1698537600,2023-10-29,timberland,Timberland,5,False
+"Nov 5 – 11, 2023",1699142400,2023-11-05,dickies,Dickies,3,False
+"Nov 5 – 11, 2023",1699142400,2023-11-05,vans,Vans,14,False
+"Nov 5 – 11, 2023",1699142400,2023-11-05,the_north_face,The North Face,3,False
+"Nov 5 – 11, 2023",1699142400,2023-11-05,supreme,Supreme,21,False
+"Nov 5 – 11, 2023",1699142400,2023-11-05,timberland,Timberland,5,False
+"Nov 12 – 18, 2023",1699747200,2023-11-12,dickies,Dickies,4,False
+"Nov 12 – 18, 2023",1699747200,2023-11-12,vans,Vans,16,False
+"Nov 12 – 18, 2023",1699747200,2023-11-12,the_north_face,The North Face,4,False
+"Nov 12 – 18, 2023",1699747200,2023-11-12,supreme,Supreme,22,False
+"Nov 12 – 18, 2023",1699747200,2023-11-12,timberland,Timberland,5,False
+"Nov 19 – 25, 2023",1700352000,2023-11-19,dickies,Dickies,5,False
+"Nov 19 – 25, 2023",1700352000,2023-11-19,vans,Vans,23,False
+"Nov 19 – 25, 2023",1700352000,2023-11-19,the_north_face,The North Face,6,False
+"Nov 19 – 25, 2023",1700352000,2023-11-19,supreme,Supreme,16,False
+"Nov 19 – 25, 2023",1700352000,2023-11-19,timberland,Timberland,8,False
+"Nov 26 – Dec 2, 2023",1700956800,2023-11-26,dickies,Dickies,5,False
+"Nov 26 – Dec 2, 2023",1700956800,2023-11-26,vans,Vans,19,False
+"Nov 26 – Dec 2, 2023",1700956800,2023-11-26,the_north_face,The North Face,6,False
+"Nov 26 – Dec 2, 2023",1700956800,2023-11-26,supreme,Supreme,23,False
+"Nov 26 – Dec 2, 2023",1700956800,2023-11-26,timberland,Timberland,7,False
+"Dec 3 – 9, 2023",1701561600,2023-12-03,dickies,Dickies,4,False
+"Dec 3 – 9, 2023",1701561600,2023-12-03,vans,Vans,18,False
+"Dec 3 – 9, 2023",1701561600,2023-12-03,the_north_face,The North Face,4,False
+"Dec 3 – 9, 2023",1701561600,2023-12-03,supreme,Supreme,25,False
+"Dec 3 – 9, 2023",1701561600,2023-12-03,timberland,Timberland,6,False
+"Dec 10 – 16, 2023",1702166400,2023-12-10,dickies,Dickies,4,False
+"Dec 10 – 16, 2023",1702166400,2023-12-10,vans,Vans,18,False
+"Dec 10 – 16, 2023",1702166400,2023-12-10,the_north_face,The North Face,4,False
+"Dec 10 – 16, 2023",1702166400,2023-12-10,supreme,Supreme,26,False
+"Dec 10 – 16, 2023",1702166400,2023-12-10,timberland,Timberland,6,False
+"Dec 17 – 23, 2023",1702771200,2023-12-17,dickies,Dickies,3,False
+"Dec 17 – 23, 2023",1702771200,2023-12-17,vans,Vans,18,False
+"Dec 17 – 23, 2023",1702771200,2023-12-17,the_north_face,The North Face,4,False
+"Dec 17 – 23, 2023",1702771200,2023-12-17,supreme,Supreme,28,False
+"Dec 17 – 23, 2023",1702771200,2023-12-17,timberland,Timberland,6,False
+"Dec 24 – 30, 2023",1703376000,2023-12-24,dickies,Dickies,3,False
+"Dec 24 – 30, 2023",1703376000,2023-12-24,vans,Vans,16,False
+"Dec 24 – 30, 2023",1703376000,2023-12-24,the_north_face,The North Face,3,False
+"Dec 24 – 30, 2023",1703376000,2023-12-24,supreme,Supreme,16,False
+"Dec 24 – 30, 2023",1703376000,2023-12-24,timberland,Timberland,5,False
+"Dec 31, 2023 – Jan 6, 2024",1703980800,2023-12-31,dickies,Dickies,3,False
+"Dec 31, 2023 – Jan 6, 2024",1703980800,2023-12-31,vans,Vans,14,False
+"Dec 31, 2023 – Jan 6, 2024",1703980800,2023-12-31,the_north_face,The North Face,3,False
+"Dec 31, 2023 – Jan 6, 2024",1703980800,2023-12-31,supreme,Supreme,18,False
+"Dec 31, 2023 – Jan 6, 2024",1703980800,2023-12-31,timberland,Timberland,4,False
+"Jan 7 – 13, 2024",1704585600,2024-01-07,dickies,Dickies,3,False
+"Jan 7 – 13, 2024",1704585600,2024-01-07,vans,Vans,14,False
+"Jan 7 – 13, 2024",1704585600,2024-01-07,the_north_face,The North Face,3,False
+"Jan 7 – 13, 2024",1704585600,2024-01-07,supreme,Supreme,20,False
+"Jan 7 – 13, 2024",1704585600,2024-01-07,timberland,Timberland,4,False
+"Jan 14 – 20, 2024",1705190400,2024-01-14,dickies,Dickies,3,False
+"Jan 14 – 20, 2024",1705190400,2024-01-14,vans,Vans,12,False
+"Jan 14 – 20, 2024",1705190400,2024-01-14,the_north_face,The North Face,3,False
+"Jan 14 – 20, 2024",1705190400,2024-01-14,supreme,Supreme,20,False
+"Jan 14 – 20, 2024",1705190400,2024-01-14,timberland,Timberland,5,False
+"Jan 21 – 27, 2024",1705795200,2024-01-21,dickies,Dickies,3,False
+"Jan 21 – 27, 2024",1705795200,2024-01-21,vans,Vans,12,False
+"Jan 21 – 27, 2024",1705795200,2024-01-21,the_north_face,The North Face,2,False
+"Jan 21 – 27, 2024",1705795200,2024-01-21,supreme,Supreme,26,False
+"Jan 21 – 27, 2024",1705795200,2024-01-21,timberland,Timberland,4,False
+"Jan 28 – Feb 3, 2024",1706400000,2024-01-28,dickies,Dickies,3,False
+"Jan 28 – Feb 3, 2024",1706400000,2024-01-28,vans,Vans,12,False
+"Jan 28 – Feb 3, 2024",1706400000,2024-01-28,the_north_face,The North Face,2,False
+"Jan 28 – Feb 3, 2024",1706400000,2024-01-28,supreme,Supreme,22,False
+"Jan 28 – Feb 3, 2024",1706400000,2024-01-28,timberland,Timberland,3,False
+"Feb 4 – 10, 2024",1707004800,2024-02-04,dickies,Dickies,3,False
+"Feb 4 – 10, 2024",1707004800,2024-02-04,vans,Vans,12,False
+"Feb 4 – 10, 2024",1707004800,2024-02-04,the_north_face,The North Face,2,False
+"Feb 4 – 10, 2024",1707004800,2024-02-04,supreme,Supreme,33,False
+"Feb 4 – 10, 2024",1707004800,2024-02-04,timberland,Timberland,3,False
+"Feb 11 – 17, 2024",1707609600,2024-02-11,dickies,Dickies,3,False
+"Feb 11 – 17, 2024",1707609600,2024-02-11,vans,Vans,12,False
+"Feb 11 – 17, 2024",1707609600,2024-02-11,the_north_face,The North Face,2,False
+"Feb 11 – 17, 2024",1707609600,2024-02-11,supreme,Supreme,24,False
+"Feb 11 – 17, 2024",1707609600,2024-02-11,timberland,Timberland,3,False
+"Feb 18 – 24, 2024",1708214400,2024-02-18,dickies,Dickies,3,False
+"Feb 18 – 24, 2024",1708214400,2024-02-18,vans,Vans,14,False
+"Feb 18 – 24, 2024",1708214400,2024-02-18,the_north_face,The North Face,2,False
+"Feb 18 – 24, 2024",1708214400,2024-02-18,supreme,Supreme,26,False
+"Feb 18 – 24, 2024",1708214400,2024-02-18,timberland,Timberland,3,False
+"Feb 25 – Mar 2, 2024",1708819200,2024-02-25,dickies,Dickies,3,False
+"Feb 25 – Mar 2, 2024",1708819200,2024-02-25,vans,Vans,14,False
+"Feb 25 – Mar 2, 2024",1708819200,2024-02-25,the_north_face,The North Face,2,False
+"Feb 25 – Mar 2, 2024",1708819200,2024-02-25,supreme,Supreme,29,False
+"Feb 25 – Mar 2, 2024",1708819200,2024-02-25,timberland,Timberland,3,False
+"Mar 3 – 9, 2024",1709424000,2024-03-03,dickies,Dickies,3,False
+"Mar 3 – 9, 2024",1709424000,2024-03-03,vans,Vans,14,False
+"Mar 3 – 9, 2024",1709424000,2024-03-03,the_north_face,The North Face,2,False
+"Mar 3 – 9, 2024",1709424000,2024-03-03,supreme,Supreme,33,False
+"Mar 3 – 9, 2024",1709424000,2024-03-03,timberland,Timberland,2,False
+"Mar 10 – 16, 2024",1710028800,2024-03-10,dickies,Dickies,3,False
+"Mar 10 – 16, 2024",1710028800,2024-03-10,vans,Vans,15,False
+"Mar 10 – 16, 2024",1710028800,2024-03-10,the_north_face,The North Face,2,False
+"Mar 10 – 16, 2024",1710028800,2024-03-10,supreme,Supreme,21,False
+"Mar 10 – 16, 2024",1710028800,2024-03-10,timberland,Timberland,2,False
+"Mar 17 – 23, 2024",1710633600,2024-03-17,dickies,Dickies,3,False
+"Mar 17 – 23, 2024",1710633600,2024-03-17,vans,Vans,13,False
+"Mar 17 – 23, 2024",1710633600,2024-03-17,the_north_face,The North Face,2,False
+"Mar 17 – 23, 2024",1710633600,2024-03-17,supreme,Supreme,24,False
+"Mar 17 – 23, 2024",1710633600,2024-03-17,timberland,Timberland,2,False
+"Mar 24 – 30, 2024",1711238400,2024-03-24,dickies,Dickies,3,False
+"Mar 24 – 30, 2024",1711238400,2024-03-24,vans,Vans,14,False
+"Mar 24 – 30, 2024",1711238400,2024-03-24,the_north_face,The North Face,2,False
+"Mar 24 – 30, 2024",1711238400,2024-03-24,supreme,Supreme,23,False
+"Mar 24 – 30, 2024",1711238400,2024-03-24,timberland,Timberland,2,False
+"Mar 31 – Apr 6, 2024",1711843200,2024-03-31,dickies,Dickies,3,False
+"Mar 31 – Apr 6, 2024",1711843200,2024-03-31,vans,Vans,13,False
+"Mar 31 – Apr 6, 2024",1711843200,2024-03-31,the_north_face,The North Face,1,False
+"Mar 31 – Apr 6, 2024",1711843200,2024-03-31,supreme,Supreme,20,False
+"Mar 31 – Apr 6, 2024",1711843200,2024-03-31,timberland,Timberland,2,False
+"Apr 7 – 13, 2024",1712448000,2024-04-07,dickies,Dickies,3,False
+"Apr 7 – 13, 2024",1712448000,2024-04-07,vans,Vans,13,False
+"Apr 7 – 13, 2024",1712448000,2024-04-07,the_north_face,The North Face,1,False
+"Apr 7 – 13, 2024",1712448000,2024-04-07,supreme,Supreme,22,False
+"Apr 7 – 13, 2024",1712448000,2024-04-07,timberland,Timberland,2,False
+"Apr 14 – 20, 2024",1713052800,2024-04-14,dickies,Dickies,3,False
+"Apr 14 – 20, 2024",1713052800,2024-04-14,vans,Vans,14,False
+"Apr 14 – 20, 2024",1713052800,2024-04-14,the_north_face,The North Face,1,False
+"Apr 14 – 20, 2024",1713052800,2024-04-14,supreme,Supreme,24,False
+"Apr 14 – 20, 2024",1713052800,2024-04-14,timberland,Timberland,4,False
+"Apr 21 – 27, 2024",1713657600,2024-04-21,dickies,Dickies,3,False
+"Apr 21 – 27, 2024",1713657600,2024-04-21,vans,Vans,14,False
+"Apr 21 – 27, 2024",1713657600,2024-04-21,the_north_face,The North Face,1,False
+"Apr 21 – 27, 2024",1713657600,2024-04-21,supreme,Supreme,30,False
+"Apr 21 – 27, 2024",1713657600,2024-04-21,timberland,Timberland,2,False
+"Apr 28 – May 4, 2024",1714262400,2024-04-28,dickies,Dickies,3,False
+"Apr 28 – May 4, 2024",1714262400,2024-04-28,vans,Vans,14,False
+"Apr 28 – May 4, 2024",1714262400,2024-04-28,the_north_face,The North Face,1,False
+"Apr 28 – May 4, 2024",1714262400,2024-04-28,supreme,Supreme,24,False
+"Apr 28 – May 4, 2024",1714262400,2024-04-28,timberland,Timberland,4,False
+"May 5 – 11, 2024",1714867200,2024-05-05,dickies,Dickies,3,False
+"May 5 – 11, 2024",1714867200,2024-05-05,vans,Vans,14,False
+"May 5 – 11, 2024",1714867200,2024-05-05,the_north_face,The North Face,1,False
+"May 5 – 11, 2024",1714867200,2024-05-05,supreme,Supreme,21,False
+"May 5 – 11, 2024",1714867200,2024-05-05,timberland,Timberland,2,False
+"May 12 – 18, 2024",1715472000,2024-05-12,dickies,Dickies,3,False
+"May 12 – 18, 2024",1715472000,2024-05-12,vans,Vans,14,False
+"May 12 – 18, 2024",1715472000,2024-05-12,the_north_face,The North Face,1,False
+"May 12 – 18, 2024",1715472000,2024-05-12,supreme,Supreme,20,False
+"May 12 – 18, 2024",1715472000,2024-05-12,timberland,Timberland,2,False
+"May 19 – 25, 2024",1716076800,2024-05-19,dickies,Dickies,3,False
+"May 19 – 25, 2024",1716076800,2024-05-19,vans,Vans,14,False
+"May 19 – 25, 2024",1716076800,2024-05-19,the_north_face,The North Face,1,False
+"May 19 – 25, 2024",1716076800,2024-05-19,supreme,Supreme,21,False
+"May 19 – 25, 2024",1716076800,2024-05-19,timberland,Timberland,2,False
+"May 26 – Jun 1, 2024",1716681600,2024-05-26,dickies,Dickies,3,False
+"May 26 – Jun 1, 2024",1716681600,2024-05-26,vans,Vans,15,False
+"May 26 – Jun 1, 2024",1716681600,2024-05-26,the_north_face,The North Face,1,False
+"May 26 – Jun 1, 2024",1716681600,2024-05-26,supreme,Supreme,20,False
+"May 26 – Jun 1, 2024",1716681600,2024-05-26,timberland,Timberland,3,False
+"Jun 2 – 8, 2024",1717286400,2024-06-02,dickies,Dickies,3,False
+"Jun 2 – 8, 2024",1717286400,2024-06-02,vans,Vans,14,False
+"Jun 2 – 8, 2024",1717286400,2024-06-02,the_north_face,The North Face,1,False
+"Jun 2 – 8, 2024",1717286400,2024-06-02,supreme,Supreme,20,False
+"Jun 2 – 8, 2024",1717286400,2024-06-02,timberland,Timberland,2,False
+"Jun 9 – 15, 2024",1717891200,2024-06-09,dickies,Dickies,3,False
+"Jun 9 – 15, 2024",1717891200,2024-06-09,vans,Vans,14,False
+"Jun 9 – 15, 2024",1717891200,2024-06-09,the_north_face,The North Face,1,False
+"Jun 9 – 15, 2024",1717891200,2024-06-09,supreme,Supreme,21,False
+"Jun 9 – 15, 2024",1717891200,2024-06-09,timberland,Timberland,3,False
+"Jun 16 – 22, 2024",1718496000,2024-06-16,dickies,Dickies,3,False
+"Jun 16 – 22, 2024",1718496000,2024-06-16,vans,Vans,13,False
+"Jun 16 – 22, 2024",1718496000,2024-06-16,the_north_face,The North Face,1,False
+"Jun 16 – 22, 2024",1718496000,2024-06-16,supreme,Supreme,24,False
+"Jun 16 – 22, 2024",1718496000,2024-06-16,timberland,Timberland,2,False
+"Jun 23 – 29, 2024",1719100800,2024-06-23,dickies,Dickies,3,False
+"Jun 23 – 29, 2024",1719100800,2024-06-23,vans,Vans,14,False
+"Jun 23 – 29, 2024",1719100800,2024-06-23,the_north_face,The North Face,1,False
+"Jun 23 – 29, 2024",1719100800,2024-06-23,supreme,Supreme,37,False
+"Jun 23 – 29, 2024",1719100800,2024-06-23,timberland,Timberland,2,False
+"Jun 30 – Jul 6, 2024",1719705600,2024-06-30,dickies,Dickies,3,False
+"Jun 30 – Jul 6, 2024",1719705600,2024-06-30,vans,Vans,15,False
+"Jun 30 – Jul 6, 2024",1719705600,2024-06-30,the_north_face,The North Face,1,False
+"Jun 30 – Jul 6, 2024",1719705600,2024-06-30,supreme,Supreme,56,False
+"Jun 30 – Jul 6, 2024",1719705600,2024-06-30,timberland,Timberland,4,False
+"Jul 7 – 13, 2024",1720310400,2024-07-07,dickies,Dickies,3,False
+"Jul 7 – 13, 2024",1720310400,2024-07-07,vans,Vans,15,False
+"Jul 7 – 13, 2024",1720310400,2024-07-07,the_north_face,The North Face,1,False
+"Jul 7 – 13, 2024",1720310400,2024-07-07,supreme,Supreme,21,False
+"Jul 7 – 13, 2024",1720310400,2024-07-07,timberland,Timberland,2,False
+"Jul 14 – 20, 2024",1720915200,2024-07-14,dickies,Dickies,3,False
+"Jul 14 – 20, 2024",1720915200,2024-07-14,vans,Vans,17,False
+"Jul 14 – 20, 2024",1720915200,2024-07-14,the_north_face,The North Face,2,False
+"Jul 14 – 20, 2024",1720915200,2024-07-14,supreme,Supreme,19,False
+"Jul 14 – 20, 2024",1720915200,2024-07-14,timberland,Timberland,2,False
+"Jul 21 – 27, 2024",1721520000,2024-07-21,dickies,Dickies,3,False
+"Jul 21 – 27, 2024",1721520000,2024-07-21,vans,Vans,18,False
+"Jul 21 – 27, 2024",1721520000,2024-07-21,the_north_face,The North Face,2,False
+"Jul 21 – 27, 2024",1721520000,2024-07-21,supreme,Supreme,19,False
+"Jul 21 – 27, 2024",1721520000,2024-07-21,timberland,Timberland,2,False
+"Jul 28 – Aug 3, 2024",1722124800,2024-07-28,dickies,Dickies,3,False
+"Jul 28 – Aug 3, 2024",1722124800,2024-07-28,vans,Vans,21,False
+"Jul 28 – Aug 3, 2024",1722124800,2024-07-28,the_north_face,The North Face,3,False
+"Jul 28 – Aug 3, 2024",1722124800,2024-07-28,supreme,Supreme,20,False
+"Jul 28 – Aug 3, 2024",1722124800,2024-07-28,timberland,Timberland,4,False
+"Aug 4 – 10, 2024",1722729600,2024-08-04,dickies,Dickies,3,False
+"Aug 4 – 10, 2024",1722729600,2024-08-04,vans,Vans,21,False
+"Aug 4 – 10, 2024",1722729600,2024-08-04,the_north_face,The North Face,2,False
+"Aug 4 – 10, 2024",1722729600,2024-08-04,supreme,Supreme,17,False
+"Aug 4 – 10, 2024",1722729600,2024-08-04,timberland,Timberland,2,False
+"Aug 11 – 17, 2024",1723334400,2024-08-11,dickies,Dickies,3,False
+"Aug 11 – 17, 2024",1723334400,2024-08-11,vans,Vans,21,False
+"Aug 11 – 17, 2024",1723334400,2024-08-11,the_north_face,The North Face,2,False
+"Aug 11 – 17, 2024",1723334400,2024-08-11,supreme,Supreme,16,False
+"Aug 11 – 17, 2024",1723334400,2024-08-11,timberland,Timberland,3,False
+"Aug 18 – 24, 2024",1723939200,2024-08-18,dickies,Dickies,3,False
+"Aug 18 – 24, 2024",1723939200,2024-08-18,vans,Vans,17,False
+"Aug 18 – 24, 2024",1723939200,2024-08-18,the_north_face,The North Face,2,False
+"Aug 18 – 24, 2024",1723939200,2024-08-18,supreme,Supreme,21,False
+"Aug 18 – 24, 2024",1723939200,2024-08-18,timberland,Timberland,3,False
+"Aug 25 – 31, 2024",1724544000,2024-08-25,dickies,Dickies,3,False
+"Aug 25 – 31, 2024",1724544000,2024-08-25,vans,Vans,15,False
+"Aug 25 – 31, 2024",1724544000,2024-08-25,the_north_face,The North Face,2,False
+"Aug 25 – 31, 2024",1724544000,2024-08-25,supreme,Supreme,18,False
+"Aug 25 – 31, 2024",1724544000,2024-08-25,timberland,Timberland,4,False
+"Sep 1 – 7, 2024",1725148800,2024-09-01,dickies,Dickies,3,False
+"Sep 1 – 7, 2024",1725148800,2024-09-01,vans,Vans,15,False
+"Sep 1 – 7, 2024",1725148800,2024-09-01,the_north_face,The North Face,2,False
+"Sep 1 – 7, 2024",1725148800,2024-09-01,supreme,Supreme,17,False
+"Sep 1 – 7, 2024",1725148800,2024-09-01,timberland,Timberland,4,False
+"Sep 8 – 14, 2024",1725753600,2024-09-08,dickies,Dickies,3,False
+"Sep 8 – 14, 2024",1725753600,2024-09-08,vans,Vans,14,False
+"Sep 8 – 14, 2024",1725753600,2024-09-08,the_north_face,The North Face,2,False
+"Sep 8 – 14, 2024",1725753600,2024-09-08,supreme,Supreme,19,False
+"Sep 8 – 14, 2024",1725753600,2024-09-08,timberland,Timberland,3,False
+"Sep 15 – 21, 2024",1726358400,2024-09-15,dickies,Dickies,3,False
+"Sep 15 – 21, 2024",1726358400,2024-09-15,vans,Vans,13,False
+"Sep 15 – 21, 2024",1726358400,2024-09-15,the_north_face,The North Face,2,False
+"Sep 15 – 21, 2024",1726358400,2024-09-15,supreme,Supreme,23,False
+"Sep 15 – 21, 2024",1726358400,2024-09-15,timberland,Timberland,3,False
+"Sep 22 – 28, 2024",1726963200,2024-09-22,dickies,Dickies,3,False
+"Sep 22 – 28, 2024",1726963200,2024-09-22,vans,Vans,13,False
+"Sep 22 – 28, 2024",1726963200,2024-09-22,the_north_face,The North Face,2,False
+"Sep 22 – 28, 2024",1726963200,2024-09-22,supreme,Supreme,20,False
+"Sep 22 – 28, 2024",1726963200,2024-09-22,timberland,Timberland,4,False
+"Sep 29 – Oct 5, 2024",1727568000,2024-09-29,dickies,Dickies,3,False
+"Sep 29 – Oct 5, 2024",1727568000,2024-09-29,vans,Vans,13,False
+"Sep 29 – Oct 5, 2024",1727568000,2024-09-29,the_north_face,The North Face,2,False
+"Sep 29 – Oct 5, 2024",1727568000,2024-09-29,supreme,Supreme,21,False
+"Sep 29 – Oct 5, 2024",1727568000,2024-09-29,timberland,Timberland,4,False
+"Oct 6 – 12, 2024",1728172800,2024-10-06,dickies,Dickies,3,False
+"Oct 6 – 12, 2024",1728172800,2024-10-06,vans,Vans,12,False
+"Oct 6 – 12, 2024",1728172800,2024-10-06,the_north_face,The North Face,2,False
+"Oct 6 – 12, 2024",1728172800,2024-10-06,supreme,Supreme,21,False
+"Oct 6 – 12, 2024",1728172800,2024-10-06,timberland,Timberland,5,False
+"Oct 13 – 19, 2024",1728777600,2024-10-13,dickies,Dickies,3,False
+"Oct 13 – 19, 2024",1728777600,2024-10-13,vans,Vans,14,False
+"Oct 13 – 19, 2024",1728777600,2024-10-13,the_north_face,The North Face,2,False
+"Oct 13 – 19, 2024",1728777600,2024-10-13,supreme,Supreme,22,False
+"Oct 13 – 19, 2024",1728777600,2024-10-13,timberland,Timberland,5,False
+"Oct 20 – 26, 2024",1729382400,2024-10-20,dickies,Dickies,3,False
+"Oct 20 – 26, 2024",1729382400,2024-10-20,vans,Vans,14,False
+"Oct 20 – 26, 2024",1729382400,2024-10-20,the_north_face,The North Face,2,False
+"Oct 20 – 26, 2024",1729382400,2024-10-20,supreme,Supreme,25,False
+"Oct 20 – 26, 2024",1729382400,2024-10-20,timberland,Timberland,5,False
+"Oct 27 – Nov 2, 2024",1729987200,2024-10-27,dickies,Dickies,3,False
+"Oct 27 – Nov 2, 2024",1729987200,2024-10-27,vans,Vans,12,False
+"Oct 27 – Nov 2, 2024",1729987200,2024-10-27,the_north_face,The North Face,2,False
+"Oct 27 – Nov 2, 2024",1729987200,2024-10-27,supreme,Supreme,27,False
+"Oct 27 – Nov 2, 2024",1729987200,2024-10-27,timberland,Timberland,4,False
+"Nov 3 – 9, 2024",1730592000,2024-11-03,dickies,Dickies,3,False
+"Nov 3 – 9, 2024",1730592000,2024-11-03,vans,Vans,12,False
+"Nov 3 – 9, 2024",1730592000,2024-11-03,the_north_face,The North Face,2,False
+"Nov 3 – 9, 2024",1730592000,2024-11-03,supreme,Supreme,36,False
+"Nov 3 – 9, 2024",1730592000,2024-11-03,timberland,Timberland,5,False
+"Nov 10 – 16, 2024",1731196800,2024-11-10,dickies,Dickies,3,False
+"Nov 10 – 16, 2024",1731196800,2024-11-10,vans,Vans,13,False
+"Nov 10 – 16, 2024",1731196800,2024-11-10,the_north_face,The North Face,3,False
+"Nov 10 – 16, 2024",1731196800,2024-11-10,supreme,Supreme,25,False
+"Nov 10 – 16, 2024",1731196800,2024-11-10,timberland,Timberland,6,False
+"Nov 17 – 23, 2024",1731801600,2024-11-17,dickies,Dickies,3,False
+"Nov 17 – 23, 2024",1731801600,2024-11-17,vans,Vans,15,False
+"Nov 17 – 23, 2024",1731801600,2024-11-17,the_north_face,The North Face,4,False
+"Nov 17 – 23, 2024",1731801600,2024-11-17,supreme,Supreme,29,False
+"Nov 17 – 23, 2024",1731801600,2024-11-17,timberland,Timberland,7,False
+"Nov 24 – 30, 2024",1732406400,2024-11-24,dickies,Dickies,4,False
+"Nov 24 – 30, 2024",1732406400,2024-11-24,vans,Vans,19,False
+"Nov 24 – 30, 2024",1732406400,2024-11-24,the_north_face,The North Face,6,False
+"Nov 24 – 30, 2024",1732406400,2024-11-24,supreme,Supreme,18,False
+"Nov 24 – 30, 2024",1732406400,2024-11-24,timberland,Timberland,9,False
+"Dec 1 – 7, 2024",1733011200,2024-12-01,dickies,Dickies,4,False
+"Dec 1 – 7, 2024",1733011200,2024-12-01,vans,Vans,17,False
+"Dec 1 – 7, 2024",1733011200,2024-12-01,the_north_face,The North Face,6,False
+"Dec 1 – 7, 2024",1733011200,2024-12-01,supreme,Supreme,24,False
+"Dec 1 – 7, 2024",1733011200,2024-12-01,timberland,Timberland,9,False
+"Dec 8 – 14, 2024",1733616000,2024-12-08,dickies,Dickies,3,False
+"Dec 8 – 14, 2024",1733616000,2024-12-08,vans,Vans,16,False
+"Dec 8 – 14, 2024",1733616000,2024-12-08,the_north_face,The North Face,4,False
+"Dec 8 – 14, 2024",1733616000,2024-12-08,supreme,Supreme,23,False
+"Dec 8 – 14, 2024",1733616000,2024-12-08,timberland,Timberland,8,False
+"Dec 15 – 21, 2024",1734220800,2024-12-15,dickies,Dickies,3,False
+"Dec 15 – 21, 2024",1734220800,2024-12-15,vans,Vans,17,False
+"Dec 15 – 21, 2024",1734220800,2024-12-15,the_north_face,The North Face,4,False
+"Dec 15 – 21, 2024",1734220800,2024-12-15,supreme,Supreme,21,False
+"Dec 15 – 21, 2024",1734220800,2024-12-15,timberland,Timberland,8,False
+"Dec 22 – 28, 2024",1734825600,2024-12-22,dickies,Dickies,3,False
+"Dec 22 – 28, 2024",1734825600,2024-12-22,vans,Vans,17,False
+"Dec 22 – 28, 2024",1734825600,2024-12-22,the_north_face,The North Face,4,False
+"Dec 22 – 28, 2024",1734825600,2024-12-22,supreme,Supreme,17,False
+"Dec 22 – 28, 2024",1734825600,2024-12-22,timberland,Timberland,8,False
+"Dec 29, 2024 – Jan 4, 2025",1735430400,2024-12-29,dickies,Dickies,3,False
+"Dec 29, 2024 – Jan 4, 2025",1735430400,2024-12-29,vans,Vans,13,False
+"Dec 29, 2024 – Jan 4, 2025",1735430400,2024-12-29,the_north_face,The North Face,3,False
+"Dec 29, 2024 – Jan 4, 2025",1735430400,2024-12-29,supreme,Supreme,14,False
+"Dec 29, 2024 – Jan 4, 2025",1735430400,2024-12-29,timberland,Timberland,6,False
+"Jan 5 – 11, 2025",1736035200,2025-01-05,dickies,Dickies,2,False
+"Jan 5 – 11, 2025",1736035200,2025-01-05,vans,Vans,11,False
+"Jan 5 – 11, 2025",1736035200,2025-01-05,the_north_face,The North Face,3,False
+"Jan 5 – 11, 2025",1736035200,2025-01-05,supreme,Supreme,25,False
+"Jan 5 – 11, 2025",1736035200,2025-01-05,timberland,Timberland,5,False
+"Jan 12 – 18, 2025",1736640000,2025-01-12,dickies,Dickies,2,False
+"Jan 12 – 18, 2025",1736640000,2025-01-12,vans,Vans,12,False
+"Jan 12 – 18, 2025",1736640000,2025-01-12,the_north_face,The North Face,3,False
+"Jan 12 – 18, 2025",1736640000,2025-01-12,supreme,Supreme,28,False
+"Jan 12 – 18, 2025",1736640000,2025-01-12,timberland,Timberland,5,False
+"Jan 19 – 25, 2025",1737244800,2025-01-19,dickies,Dickies,2,False
+"Jan 19 – 25, 2025",1737244800,2025-01-19,vans,Vans,11,False
+"Jan 19 – 25, 2025",1737244800,2025-01-19,the_north_face,The North Face,3,False
+"Jan 19 – 25, 2025",1737244800,2025-01-19,supreme,Supreme,24,False
+"Jan 19 – 25, 2025",1737244800,2025-01-19,timberland,Timberland,5,False
+"Jan 26 – Feb 1, 2025",1737849600,2025-01-26,dickies,Dickies,2,False
+"Jan 26 – Feb 1, 2025",1737849600,2025-01-26,vans,Vans,12,False
+"Jan 26 – Feb 1, 2025",1737849600,2025-01-26,the_north_face,The North Face,2,False
+"Jan 26 – Feb 1, 2025",1737849600,2025-01-26,supreme,Supreme,21,False
+"Jan 26 – Feb 1, 2025",1737849600,2025-01-26,timberland,Timberland,4,False
+"Feb 2 – 8, 2025",1738454400,2025-02-02,dickies,Dickies,2,False
+"Feb 2 – 8, 2025",1738454400,2025-02-02,vans,Vans,11,False
+"Feb 2 – 8, 2025",1738454400,2025-02-02,the_north_face,The North Face,2,False
+"Feb 2 – 8, 2025",1738454400,2025-02-02,supreme,Supreme,21,False
+"Feb 2 – 8, 2025",1738454400,2025-02-02,timberland,Timberland,3,False
+"Feb 9 – 15, 2025",1739059200,2025-02-09,dickies,Dickies,2,False
+"Feb 9 – 15, 2025",1739059200,2025-02-09,vans,Vans,11,False
+"Feb 9 – 15, 2025",1739059200,2025-02-09,the_north_face,The North Face,2,False
+"Feb 9 – 15, 2025",1739059200,2025-02-09,supreme,Supreme,21,False
+"Feb 9 – 15, 2025",1739059200,2025-02-09,timberland,Timberland,3,False
+"Feb 16 – 22, 2025",1739664000,2025-02-16,dickies,Dickies,2,False
+"Feb 16 – 22, 2025",1739664000,2025-02-16,vans,Vans,12,False
+"Feb 16 – 22, 2025",1739664000,2025-02-16,the_north_face,The North Face,2,False
+"Feb 16 – 22, 2025",1739664000,2025-02-16,supreme,Supreme,23,False
+"Feb 16 – 22, 2025",1739664000,2025-02-16,timberland,Timberland,4,False
+"Feb 23 – Mar 1, 2025",1740268800,2025-02-23,dickies,Dickies,3,False
+"Feb 23 – Mar 1, 2025",1740268800,2025-02-23,vans,Vans,12,False
+"Feb 23 – Mar 1, 2025",1740268800,2025-02-23,the_north_face,The North Face,2,False
+"Feb 23 – Mar 1, 2025",1740268800,2025-02-23,supreme,Supreme,25,False
+"Feb 23 – Mar 1, 2025",1740268800,2025-02-23,timberland,Timberland,3,False
+"Mar 2 – 8, 2025",1740873600,2025-03-02,dickies,Dickies,2,False
+"Mar 2 – 8, 2025",1740873600,2025-03-02,vans,Vans,13,False
+"Mar 2 – 8, 2025",1740873600,2025-03-02,the_north_face,The North Face,2,False
+"Mar 2 – 8, 2025",1740873600,2025-03-02,supreme,Supreme,27,False
+"Mar 2 – 8, 2025",1740873600,2025-03-02,timberland,Timberland,3,False
+"Mar 9 – 15, 2025",1741478400,2025-03-09,dickies,Dickies,2,False
+"Mar 9 – 15, 2025",1741478400,2025-03-09,vans,Vans,13,False
+"Mar 9 – 15, 2025",1741478400,2025-03-09,the_north_face,The North Face,2,False
+"Mar 9 – 15, 2025",1741478400,2025-03-09,supreme,Supreme,22,False
+"Mar 9 – 15, 2025",1741478400,2025-03-09,timberland,Timberland,3,False
+"Mar 16 – 22, 2025",1742083200,2025-03-16,dickies,Dickies,2,False
+"Mar 16 – 22, 2025",1742083200,2025-03-16,vans,Vans,13,False
+"Mar 16 – 22, 2025",1742083200,2025-03-16,the_north_face,The North Face,2,False
+"Mar 16 – 22, 2025",1742083200,2025-03-16,supreme,Supreme,24,False
+"Mar 16 – 22, 2025",1742083200,2025-03-16,timberland,Timberland,3,False
+"Mar 23 – 29, 2025",1742688000,2025-03-23,dickies,Dickies,3,False
+"Mar 23 – 29, 2025",1742688000,2025-03-23,vans,Vans,13,False
+"Mar 23 – 29, 2025",1742688000,2025-03-23,the_north_face,The North Face,1,False
+"Mar 23 – 29, 2025",1742688000,2025-03-23,supreme,Supreme,25,False
+"Mar 23 – 29, 2025",1742688000,2025-03-23,timberland,Timberland,3,False
+"Mar 30 – Apr 5, 2025",1743292800,2025-03-30,dickies,Dickies,2,False
+"Mar 30 – Apr 5, 2025",1743292800,2025-03-30,vans,Vans,13,False
+"Mar 30 – Apr 5, 2025",1743292800,2025-03-30,the_north_face,The North Face,1,False
+"Mar 30 – Apr 5, 2025",1743292800,2025-03-30,supreme,Supreme,56,False
+"Mar 30 – Apr 5, 2025",1743292800,2025-03-30,timberland,Timberland,2,False
+"Apr 6 – 12, 2025",1743897600,2025-04-06,dickies,Dickies,2,False
+"Apr 6 – 12, 2025",1743897600,2025-04-06,vans,Vans,12,False
+"Apr 6 – 12, 2025",1743897600,2025-04-06,the_north_face,The North Face,1,False
+"Apr 6 – 12, 2025",1743897600,2025-04-06,supreme,Supreme,29,False
+"Apr 6 – 12, 2025",1743897600,2025-04-06,timberland,Timberland,2,False
+"Apr 13 – 19, 2025",1744502400,2025-04-13,dickies,Dickies,2,False
+"Apr 13 – 19, 2025",1744502400,2025-04-13,vans,Vans,12,False
+"Apr 13 – 19, 2025",1744502400,2025-04-13,the_north_face,The North Face,1,False
+"Apr 13 – 19, 2025",1744502400,2025-04-13,supreme,Supreme,30,False
+"Apr 13 – 19, 2025",1744502400,2025-04-13,timberland,Timberland,2,False
+"Apr 20 – 26, 2025",1745107200,2025-04-20,dickies,Dickies,2,False
+"Apr 20 – 26, 2025",1745107200,2025-04-20,vans,Vans,12,False
+"Apr 20 – 26, 2025",1745107200,2025-04-20,the_north_face,The North Face,1,False
+"Apr 20 – 26, 2025",1745107200,2025-04-20,supreme,Supreme,25,False
+"Apr 20 – 26, 2025",1745107200,2025-04-20,timberland,Timberland,2,False
+"Apr 27 – May 3, 2025",1745712000,2025-04-27,dickies,Dickies,2,False
+"Apr 27 – May 3, 2025",1745712000,2025-04-27,vans,Vans,12,False
+"Apr 27 – May 3, 2025",1745712000,2025-04-27,the_north_face,The North Face,1,False
+"Apr 27 – May 3, 2025",1745712000,2025-04-27,supreme,Supreme,23,False
+"Apr 27 – May 3, 2025",1745712000,2025-04-27,timberland,Timberland,2,False
+"May 4 – 10, 2025",1746316800,2025-05-04,dickies,Dickies,2,False
+"May 4 – 10, 2025",1746316800,2025-05-04,vans,Vans,13,False
+"May 4 – 10, 2025",1746316800,2025-05-04,the_north_face,The North Face,1,False
+"May 4 – 10, 2025",1746316800,2025-05-04,supreme,Supreme,23,False
+"May 4 – 10, 2025",1746316800,2025-05-04,timberland,Timberland,2,False
+"May 11 – 17, 2025",1746921600,2025-05-11,dickies,Dickies,2,False
+"May 11 – 17, 2025",1746921600,2025-05-11,vans,Vans,12,False
+"May 11 – 17, 2025",1746921600,2025-05-11,the_north_face,The North Face,1,False
+"May 11 – 17, 2025",1746921600,2025-05-11,supreme,Supreme,25,False
+"May 11 – 17, 2025",1746921600,2025-05-11,timberland,Timberland,3,False
+"May 18 – 24, 2025",1747526400,2025-05-18,dickies,Dickies,2,False
+"May 18 – 24, 2025",1747526400,2025-05-18,vans,Vans,12,False
+"May 18 – 24, 2025",1747526400,2025-05-18,the_north_face,The North Face,1,False
+"May 18 – 24, 2025",1747526400,2025-05-18,supreme,Supreme,22,False
+"May 18 – 24, 2025",1747526400,2025-05-18,timberland,Timberland,2,False
+"May 25 – 31, 2025",1748131200,2025-05-25,dickies,Dickies,3,False
+"May 25 – 31, 2025",1748131200,2025-05-25,vans,Vans,13,False
+"May 25 – 31, 2025",1748131200,2025-05-25,the_north_face,The North Face,1,False
+"May 25 – 31, 2025",1748131200,2025-05-25,supreme,Supreme,20,False
+"May 25 – 31, 2025",1748131200,2025-05-25,timberland,Timberland,2,False
+"Jun 1 – 7, 2025",1748736000,2025-06-01,dickies,Dickies,2,False
+"Jun 1 – 7, 2025",1748736000,2025-06-01,vans,Vans,12,False
+"Jun 1 – 7, 2025",1748736000,2025-06-01,the_north_face,The North Face,1,False
+"Jun 1 – 7, 2025",1748736000,2025-06-01,supreme,Supreme,20,False
+"Jun 1 – 7, 2025",1748736000,2025-06-01,timberland,Timberland,3,False
+"Jun 8 – 14, 2025",1749340800,2025-06-08,dickies,Dickies,2,False
+"Jun 8 – 14, 2025",1749340800,2025-06-08,vans,Vans,12,False
+"Jun 8 – 14, 2025",1749340800,2025-06-08,the_north_face,The North Face,1,False
+"Jun 8 – 14, 2025",1749340800,2025-06-08,supreme,Supreme,18,False
+"Jun 8 – 14, 2025",1749340800,2025-06-08,timberland,Timberland,3,False
+"Jun 15 – 21, 2025",1749945600,2025-06-15,dickies,Dickies,2,False
+"Jun 15 – 21, 2025",1749945600,2025-06-15,vans,Vans,12,False
+"Jun 15 – 21, 2025",1749945600,2025-06-15,the_north_face,The North Face,1,False
+"Jun 15 – 21, 2025",1749945600,2025-06-15,supreme,Supreme,22,False
+"Jun 15 – 21, 2025",1749945600,2025-06-15,timberland,Timberland,2,False
+"Jun 22 – 28, 2025",1750550400,2025-06-22,dickies,Dickies,2,False
+"Jun 22 – 28, 2025",1750550400,2025-06-22,vans,Vans,12,False
+"Jun 22 – 28, 2025",1750550400,2025-06-22,the_north_face,The North Face,1,False
+"Jun 22 – 28, 2025",1750550400,2025-06-22,supreme,Supreme,37,False
+"Jun 22 – 28, 2025",1750550400,2025-06-22,timberland,Timberland,2,False
+"Jun 29 – Jul 5, 2025",1751155200,2025-06-29,dickies,Dickies,2,False
+"Jun 29 – Jul 5, 2025",1751155200,2025-06-29,vans,Vans,13,False
+"Jun 29 – Jul 5, 2025",1751155200,2025-06-29,the_north_face,The North Face,1,False
+"Jun 29 – Jul 5, 2025",1751155200,2025-06-29,supreme,Supreme,21,False
+"Jun 29 – Jul 5, 2025",1751155200,2025-06-29,timberland,Timberland,2,False
+"Jul 6 – 12, 2025",1751760000,2025-07-06,dickies,Dickies,2,False
+"Jul 6 – 12, 2025",1751760000,2025-07-06,vans,Vans,14,False
+"Jul 6 – 12, 2025",1751760000,2025-07-06,the_north_face,The North Face,2,False
+"Jul 6 – 12, 2025",1751760000,2025-07-06,supreme,Supreme,21,False
+"Jul 6 – 12, 2025",1751760000,2025-07-06,timberland,Timberland,3,False
+"Jul 13 – 19, 2025",1752364800,2025-07-13,dickies,Dickies,3,False
+"Jul 13 – 19, 2025",1752364800,2025-07-13,vans,Vans,15,False
+"Jul 13 – 19, 2025",1752364800,2025-07-13,the_north_face,The North Face,2,False
+"Jul 13 – 19, 2025",1752364800,2025-07-13,supreme,Supreme,20,False
+"Jul 13 – 19, 2025",1752364800,2025-07-13,timberland,Timberland,3,False
+"Jul 20 – 26, 2025",1752969600,2025-07-20,dickies,Dickies,3,False
+"Jul 20 – 26, 2025",1752969600,2025-07-20,vans,Vans,17,False
+"Jul 20 – 26, 2025",1752969600,2025-07-20,the_north_face,The North Face,2,False
+"Jul 20 – 26, 2025",1752969600,2025-07-20,supreme,Supreme,24,False
+"Jul 20 – 26, 2025",1752969600,2025-07-20,timberland,Timberland,3,False
+"Jul 27 – Aug 2, 2025",1753574400,2025-07-27,dickies,Dickies,2,False
+"Jul 27 – Aug 2, 2025",1753574400,2025-07-27,vans,Vans,19,False
+"Jul 27 – Aug 2, 2025",1753574400,2025-07-27,the_north_face,The North Face,3,False
+"Jul 27 – Aug 2, 2025",1753574400,2025-07-27,supreme,Supreme,27,False
+"Jul 27 – Aug 2, 2025",1753574400,2025-07-27,timberland,Timberland,3,False
+"Aug 3 – 9, 2025",1754179200,2025-08-03,dickies,Dickies,3,False
+"Aug 3 – 9, 2025",1754179200,2025-08-03,vans,Vans,18,False
+"Aug 3 – 9, 2025",1754179200,2025-08-03,the_north_face,The North Face,2,False
+"Aug 3 – 9, 2025",1754179200,2025-08-03,supreme,Supreme,19,False
+"Aug 3 – 9, 2025",1754179200,2025-08-03,timberland,Timberland,3,False
+"Aug 10 – 16, 2025",1754784000,2025-08-10,dickies,Dickies,3,False
+"Aug 10 – 16, 2025",1754784000,2025-08-10,vans,Vans,17,False
+"Aug 10 – 16, 2025",1754784000,2025-08-10,the_north_face,The North Face,2,False
+"Aug 10 – 16, 2025",1754784000,2025-08-10,supreme,Supreme,26,False
+"Aug 10 – 16, 2025",1754784000,2025-08-10,timberland,Timberland,3,False
+"Aug 17 – 23, 2025",1755388800,2025-08-17,dickies,Dickies,2,False
+"Aug 17 – 23, 2025",1755388800,2025-08-17,vans,Vans,14,False
+"Aug 17 – 23, 2025",1755388800,2025-08-17,the_north_face,The North Face,2,False
+"Aug 17 – 23, 2025",1755388800,2025-08-17,supreme,Supreme,18,False
+"Aug 17 – 23, 2025",1755388800,2025-08-17,timberland,Timberland,3,False
+"Aug 24 – 30, 2025",1755993600,2025-08-24,dickies,Dickies,3,False
+"Aug 24 – 30, 2025",1755993600,2025-08-24,vans,Vans,14,False
+"Aug 24 – 30, 2025",1755993600,2025-08-24,the_north_face,The North Face,2,False
+"Aug 24 – 30, 2025",1755993600,2025-08-24,supreme,Supreme,23,False
+"Aug 24 – 30, 2025",1755993600,2025-08-24,timberland,Timberland,3,False
+"Aug 31 – Sep 6, 2025",1756598400,2025-08-31,dickies,Dickies,4,False
+"Aug 31 – Sep 6, 2025",1756598400,2025-08-31,vans,Vans,14,False
+"Aug 31 – Sep 6, 2025",1756598400,2025-08-31,the_north_face,The North Face,2,False
+"Aug 31 – Sep 6, 2025",1756598400,2025-08-31,supreme,Supreme,22,False
+"Aug 31 – Sep 6, 2025",1756598400,2025-08-31,timberland,Timberland,6,False
+"Sep 7 – 13, 2025",1757203200,2025-09-07,dickies,Dickies,4,False
+"Sep 7 – 13, 2025",1757203200,2025-09-07,vans,Vans,12,False
+"Sep 7 – 13, 2025",1757203200,2025-09-07,the_north_face,The North Face,2,False
+"Sep 7 – 13, 2025",1757203200,2025-09-07,supreme,Supreme,28,False
+"Sep 7 – 13, 2025",1757203200,2025-09-07,timberland,Timberland,6,False
+"Sep 14 – 20, 2025",1757808000,2025-09-14,dickies,Dickies,4,False
+"Sep 14 – 20, 2025",1757808000,2025-09-14,vans,Vans,15,False
+"Sep 14 – 20, 2025",1757808000,2025-09-14,the_north_face,The North Face,2,False
+"Sep 14 – 20, 2025",1757808000,2025-09-14,supreme,Supreme,23,False
+"Sep 14 – 20, 2025",1757808000,2025-09-14,timberland,Timberland,6,False
+"Sep 21 – 27, 2025",1758412800,2025-09-21,dickies,Dickies,3,False
+"Sep 21 – 27, 2025",1758412800,2025-09-21,vans,Vans,16,False
+"Sep 21 – 27, 2025",1758412800,2025-09-21,the_north_face,The North Face,2,False
+"Sep 21 – 27, 2025",1758412800,2025-09-21,supreme,Supreme,22,False
+"Sep 21 – 27, 2025",1758412800,2025-09-21,timberland,Timberland,6,False
+"Sep 28 – Oct 4, 2025",1759017600,2025-09-28,dickies,Dickies,3,False
+"Sep 28 – Oct 4, 2025",1759017600,2025-09-28,vans,Vans,14,False
+"Sep 28 – Oct 4, 2025",1759017600,2025-09-28,the_north_face,The North Face,2,False
+"Sep 28 – Oct 4, 2025",1759017600,2025-09-28,supreme,Supreme,22,False
+"Sep 28 – Oct 4, 2025",1759017600,2025-09-28,timberland,Timberland,6,False
+"Oct 5 – 11, 2025",1759622400,2025-10-05,dickies,Dickies,4,False
+"Oct 5 – 11, 2025",1759622400,2025-10-05,vans,Vans,12,False
+"Oct 5 – 11, 2025",1759622400,2025-10-05,the_north_face,The North Face,2,False
+"Oct 5 – 11, 2025",1759622400,2025-10-05,supreme,Supreme,26,False
+"Oct 5 – 11, 2025",1759622400,2025-10-05,timberland,Timberland,5,False
+"Oct 12 – 18, 2025",1760227200,2025-10-12,dickies,Dickies,3,False
+"Oct 12 – 18, 2025",1760227200,2025-10-12,vans,Vans,12,False
+"Oct 12 – 18, 2025",1760227200,2025-10-12,the_north_face,The North Face,2,False
+"Oct 12 – 18, 2025",1760227200,2025-10-12,supreme,Supreme,26,False
+"Oct 12 – 18, 2025",1760227200,2025-10-12,timberland,Timberland,6,False
+"Oct 19 – 25, 2025",1760832000,2025-10-19,dickies,Dickies,3,False
+"Oct 19 – 25, 2025",1760832000,2025-10-19,vans,Vans,11,False
+"Oct 19 – 25, 2025",1760832000,2025-10-19,the_north_face,The North Face,2,False
+"Oct 19 – 25, 2025",1760832000,2025-10-19,supreme,Supreme,25,False
+"Oct 19 – 25, 2025",1760832000,2025-10-19,timberland,Timberland,6,False
+"Oct 26 – Nov 1, 2025",1761436800,2025-10-26,dickies,Dickies,3,False
+"Oct 26 – Nov 1, 2025",1761436800,2025-10-26,vans,Vans,11,False
+"Oct 26 – Nov 1, 2025",1761436800,2025-10-26,the_north_face,The North Face,3,False
+"Oct 26 – Nov 1, 2025",1761436800,2025-10-26,supreme,Supreme,25,False
+"Oct 26 – Nov 1, 2025",1761436800,2025-10-26,timberland,Timberland,6,False
+"Nov 2 – 8, 2025",1762041600,2025-11-02,dickies,Dickies,3,False
+"Nov 2 – 8, 2025",1762041600,2025-11-02,vans,Vans,12,False
+"Nov 2 – 8, 2025",1762041600,2025-11-02,the_north_face,The North Face,3,False
+"Nov 2 – 8, 2025",1762041600,2025-11-02,supreme,Supreme,45,False
+"Nov 2 – 8, 2025",1762041600,2025-11-02,timberland,Timberland,6,False
+"Nov 9 – 15, 2025",1762646400,2025-11-09,dickies,Dickies,3,False
+"Nov 9 – 15, 2025",1762646400,2025-11-09,vans,Vans,14,False
+"Nov 9 – 15, 2025",1762646400,2025-11-09,the_north_face,The North Face,4,False
+"Nov 9 – 15, 2025",1762646400,2025-11-09,supreme,Supreme,37,False
+"Nov 9 – 15, 2025",1762646400,2025-11-09,timberland,Timberland,7,False
+"Nov 16 – 22, 2025",1763251200,2025-11-16,dickies,Dickies,3,False
+"Nov 16 – 22, 2025",1763251200,2025-11-16,vans,Vans,16,False
+"Nov 16 – 22, 2025",1763251200,2025-11-16,the_north_face,The North Face,6,False
+"Nov 16 – 22, 2025",1763251200,2025-11-16,supreme,Supreme,35,False
+"Nov 16 – 22, 2025",1763251200,2025-11-16,timberland,Timberland,7,False
+"Nov 23 – 29, 2025",1763856000,2025-11-23,dickies,Dickies,3,False
+"Nov 23 – 29, 2025",1763856000,2025-11-23,vans,Vans,18,False
+"Nov 23 – 29, 2025",1763856000,2025-11-23,the_north_face,The North Face,7,False
+"Nov 23 – 29, 2025",1763856000,2025-11-23,supreme,Supreme,26,False
+"Nov 23 – 29, 2025",1763856000,2025-11-23,timberland,Timberland,10,False
+"Nov 30 – Dec 6, 2025",1764460800,2025-11-30,dickies,Dickies,3,False
+"Nov 30 – Dec 6, 2025",1764460800,2025-11-30,vans,Vans,19,False
+"Nov 30 – Dec 6, 2025",1764460800,2025-11-30,the_north_face,The North Face,6,False
+"Nov 30 – Dec 6, 2025",1764460800,2025-11-30,supreme,Supreme,35,False
+"Nov 30 – Dec 6, 2025",1764460800,2025-11-30,timberland,Timberland,10,False
+"Dec 7 – 13, 2025",1765065600,2025-12-07,dickies,Dickies,3,False
+"Dec 7 – 13, 2025",1765065600,2025-12-07,vans,Vans,20,False
+"Dec 7 – 13, 2025",1765065600,2025-12-07,the_north_face,The North Face,5,False
+"Dec 7 – 13, 2025",1765065600,2025-12-07,supreme,Supreme,37,False
+"Dec 7 – 13, 2025",1765065600,2025-12-07,timberland,Timberland,8,False
+"Dec 14 – 20, 2025",1765670400,2025-12-14,dickies,Dickies,3,False
+"Dec 14 – 20, 2025",1765670400,2025-12-14,vans,Vans,17,False
+"Dec 14 – 20, 2025",1765670400,2025-12-14,the_north_face,The North Face,5,False
+"Dec 14 – 20, 2025",1765670400,2025-12-14,supreme,Supreme,38,False
+"Dec 14 – 20, 2025",1765670400,2025-12-14,timberland,Timberland,9,False
+"Dec 21 – 27, 2025",1766275200,2025-12-21,dickies,Dickies,3,False
+"Dec 21 – 27, 2025",1766275200,2025-12-21,vans,Vans,16,False
+"Dec 21 – 27, 2025",1766275200,2025-12-21,the_north_face,The North Face,4,False
+"Dec 21 – 27, 2025",1766275200,2025-12-21,supreme,Supreme,80,False
+"Dec 21 – 27, 2025",1766275200,2025-12-21,timberland,Timberland,8,False
+"Dec 28, 2025 – Jan 3, 2026",1766880000,2025-12-28,dickies,Dickies,2,False
+"Dec 28, 2025 – Jan 3, 2026",1766880000,2025-12-28,vans,Vans,14,False
+"Dec 28, 2025 – Jan 3, 2026",1766880000,2025-12-28,the_north_face,The North Face,3,False
+"Dec 28, 2025 – Jan 3, 2026",1766880000,2025-12-28,supreme,Supreme,75,False
+"Dec 28, 2025 – Jan 3, 2026",1766880000,2025-12-28,timberland,Timberland,6,False
+"Jan 4 – 10, 2026",1767484800,2026-01-04,dickies,Dickies,2,False
+"Jan 4 – 10, 2026",1767484800,2026-01-04,vans,Vans,12,False
+"Jan 4 – 10, 2026",1767484800,2026-01-04,the_north_face,The North Face,3,False
+"Jan 4 – 10, 2026",1767484800,2026-01-04,supreme,Supreme,59,False
+"Jan 4 – 10, 2026",1767484800,2026-01-04,timberland,Timberland,5,False
+"Jan 11 – 17, 2026",1768089600,2026-01-11,dickies,Dickies,2,False
+"Jan 11 – 17, 2026",1768089600,2026-01-11,vans,Vans,13,False
+"Jan 11 – 17, 2026",1768089600,2026-01-11,the_north_face,The North Face,3,False
+"Jan 11 – 17, 2026",1768089600,2026-01-11,supreme,Supreme,54,False
+"Jan 11 – 17, 2026",1768089600,2026-01-11,timberland,Timberland,4,False
+"Jan 18 – 24, 2026",1768694400,2026-01-18,dickies,Dickies,2,False
+"Jan 18 – 24, 2026",1768694400,2026-01-18,vans,Vans,12,False
+"Jan 18 – 24, 2026",1768694400,2026-01-18,the_north_face,The North Face,3,False
+"Jan 18 – 24, 2026",1768694400,2026-01-18,supreme,Supreme,38,False
+"Jan 18 – 24, 2026",1768694400,2026-01-18,timberland,Timberland,4,False
+"Jan 25 – 31, 2026",1769299200,2026-01-25,dickies,Dickies,2,True
+"Jan 25 – 31, 2026",1769299200,2026-01-25,vans,Vans,11,True
+"Jan 25 – 31, 2026",1769299200,2026-01-25,the_north_face,The North Face,3,True
+"Jan 25 – 31, 2026",1769299200,2026-01-25,supreme,Supreme,31,True
+"Jan 25 – 31, 2026",1769299200,2026-01-25,timberland,Timberland,5,True
